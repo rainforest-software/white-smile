@@ -10,7 +10,7 @@
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family: var(--font-inter), var(--font-heebo), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
