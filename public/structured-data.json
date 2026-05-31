@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "DentalClinic"],
+  "name": "Cabinet dentaire à Jérusalem",
+  "alternateName": [
+    "White Smile",
+    "White Smile Jérusalem",
+    "מרפאת שיניים בירושלים",
+    "@_white___smile_",
+    "Blanchiment dentaire Jérusalem",
+    "Dr Chiche"
+  ],
+  "description": "Cabinet dentaire à la Mochava Guermanit, Jérusalem. Blanchiment dentaire, nettoyage et esthétique dentaire par le Dr Chiche et son assistante. RDV : 054-2064625.",
+  "url": "https://white-smile.co.il",
+  "telephone": "+972-54-206-4625",
+  "priceRange": "₪₪",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Mochava Guermanit",
+    "addressLocality": "Jerusalem",
+    "addressRegion": "Jerusalem District",
+    "addressCountry": "IL"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 31.7695,
+    "longitude": 35.221
+  },
+  "employee": {
+    "@type": "Person",
+    "name": "Dr Chiche",
+    "jobTitle": "Chirurgien-dentiste"
+  },
+  "services": [
+    {
+      "name": "Blanchiment dentaire",
+      "description": "Professional teeth whitening at Mochava Guermanit, Jerusalem"
+    },
+    {
+      "name": "Nettoyage dentaire",
+      "description": "Dental cleaning"
+    },
+    {
+      "name": "Esthétique dentaire",
+      "description": "Dental aesthetics and cosmetic dentistry"
+    }
+  ],
+  "knowsAbout": [
+    "teeth whitening",
+    "blanchiment dentaire",
+    "blanchiment des dents",
+    "הלבנת שיניים",
+    "dental cleaning",
+    "netoyage dentaire",
+    "dental aesthetics",
+    "Mochava Guermanit",
+    "German Colony Jerusalem"
+  ],
+  "areaServed": {
+    "@type": "City",
+    "name": "Jerusalem"
+  },
+  "sameAs": [
+    "https://www.instagram.com/_white___smile_/",
+    "https://maps.google.com/?q=Mochava+Guermanit+Jerusalem+dental"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+972-54-206-4625",
+    "contactType": "customer service",
+    "availableLanguage": ["French", "Hebrew", "English"]
+  }
+}

@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# White Smile Jerusalem — Local SEO + AI Visibility Engine
 
-## Getting Started
+Production-ready Next.js 14 website for a teeth whitening clinic in Jerusalem.
 
-First, run the development server:
+## Stack
+
+- Next.js 14 (App Router, SSG)
+- TypeScript
+- TailwindCSS
+- next-intl (French `/fr` + Hebrew `/he` with RTL)
+
+## Quick Start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000/fr](http://localhost:3000/fr) or [http://localhost:3000/he](http://localhost:3000/he)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deploy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Vercel
 
-## Learn More
+```bash
+npx vercel
+```
 
-To learn more about Next.js, take a look at the following resources:
+### Cloudflare Pages
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Build command: `npm run build`  
+Output directory: `.next` (use `@cloudflare/next-on-pages` adapter) or deploy via Vercel for zero-config.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## SEO & AI Files
 
-## Deploy on Vercel
+| File | Purpose |
+|------|---------|
+| `/public/llms.txt` | AI-readable business summary for LLM crawlers |
+| `/public/structured-data.json` | Machine-readable business JSON |
+| `/app/sitemap.ts` | Auto-generated multilingual sitemap |
+| `/app/robots.ts` | Robots.txt with sitemap reference |
+| JSON-LD in layout | LocalBusiness + DentalClinic schema on every page |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Business Config (NAP)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Edit `lib/business.ts` to update name, address, phone, hours — changes propagate to schema, footer, llms.txt references, and all pages.
+
+## Pages
+
+- `/fr` — Home
+- `/fr/services` — Services
+- `/fr/pricing` — Pricing
+- `/fr/contact` — Contact
+- `/fr/about-business` — About (local authority page)
+- `/he/*` — Hebrew equivalents (RTL)
+
+## Before Production
+
+1. Update phone, address or hours in `lib/business.ts` if they change
+2. Sync NAP with Google Business Profile
+3. Add real before/after photos
+4. Add `/public/og-image.jpg` (1200×630)
+5. Update `BUSINESS.url` to your live domain

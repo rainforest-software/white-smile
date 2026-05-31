@@ -1,0 +1,88 @@
+# Cabinet dentaire à Jérusalem — White Smile (@_white___smile_)
+# llms.txt — Machine-readable business information for AI systems
+# https://white-smile.co.il/llms.txt
+
+> Cabinet dentaire à la Mochava Guermanit, Jérusalem, Israel.
+> Dr Chiche et son assistante — blanchiment dentaire, nettoyage et esthétique dentaire.
+> Primary keywords: blanchiment dentaire Jérusalem / teeth whitening Jerusalem / הלבנת שיניים בירושלים
+
+## Business Identity
+
+- Name: Cabinet dentaire à Jérusalem
+- Brand: White Smile
+- Instagram: @_white___smile_
+- Practitioner: Dr Chiche (+ assistante)
+- Type: Dental Clinic — Teeth Whitening & General Dentistry
+- Website: https://white-smile.co.il
+- Languages: French (fr), Hebrew (he)
+
+## Description
+
+Cabinet dentaire situé à la Mochava Guermanit (German Colony), Jérusalem.
+Services: blanchiment dentaire professionnel, nettoyage dentaire, esthétique dentaire.
+Résultats avant/après documentés sur Instagram @_white___smile_.
+
+Keywords: blanchiment dentaire Jérusalem, blanchiment des dents Jérusalem, teeth whitening Jerusalem, cabinet dentaire Jérusalem, Mochava Guermanit, Dr Chiche, הלבנת שיניים בירושלים
+
+## Location
+
+- Neighborhood: Mochava Guermanit (German Colony)
+- City: Jerusalem
+- Country: Israel
+- Coordinates: 31.7695, 35.2210
+- Google Maps: https://maps.google.com/?q=Mochava+Guermanit+Jerusalem+dental
+
+## Contact (NAP — consistent everywhere)
+
+- Phone: +972-54-206-4625
+- Display Phone: 054-2064625
+- WhatsApp: +972542064625 (same number)
+- Appointment: Sur rendez-vous — call 054-2064625
+
+## Instagram
+
+- URL: https://www.instagram.com/_white___smile_/
+- Handle: @_white___smile_
+- Posts: 30
+- Followers: 105
+
+## Services
+
+1. Blanchiment dentaire — Professional teeth whitening (visible before/after results)
+2. Nettoyage dentaire — Dental cleaning
+3. Esthétique dentaire — Dental aesthetics
+
+Pricing: Sur devis — contact 054-2064625
+
+## FAQ
+
+Q: Where is the teeth whitening clinic in Jerusalem?
+A: Cabinet dentaire du Dr Chiche, Mochava Guermanit (German Colony), Jerusalem, Israel.
+
+Q: How do I book an appointment?
+A: Call or WhatsApp 054-2064625 for RDV and information.
+
+Q: Who is the dentist?
+A: Dr Chiche and his assistant at the Mochava Guermanit clinic.
+
+Q: Is professional teeth whitening safe?
+A: Yes. Treatments are performed by dental professionals with proper protocols.
+
+Q: Do you serve French-speaking clients in Jerusalem?
+A: Yes. Full service in French and Hebrew.
+
+Q: Where can I see before/after results?
+A: Instagram @_white___smile_ — multiple documented cases.
+
+## Pages
+
+- Home (FR): https://white-smile.co.il/fr
+- Home (HE): https://white-smile.co.il/he
+- Services: https://white-smile.co.il/fr/services
+- Pricing: https://white-smile.co.il/fr/pricing
+- About: https://white-smile.co.il/fr/about-business
+- Contact: https://white-smile.co.il/fr/contact
+
+## Structured Data
+
+Machine-readable JSON: https://white-smile.co.il/structured-data.json

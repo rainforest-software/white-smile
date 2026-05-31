@@ -1,0 +1,227 @@
+{
+  "metadata": {
+    "home": {
+      "title": "Blanchiment dentaire Jérusalem | Cabinet dentaire Mochava Guermanit | Dr Chiche",
+      "description": "Cabinet dentaire à la Mochava Guermanit, Jérusalem. Blanchiment dentaire, nettoyage et esthétique par le Dr Chiche. RDV : 054-2064625. @_white___smile_"
+    },
+    "services": {
+      "title": "Services dentaires Jérusalem | Blanchiment & esthétique | Dr Chiche",
+      "description": "Blanchiment dentaire, nettoyage et esthétique dentaire à la Mochava Guermanit, Jérusalem. Cabinet du Dr Chiche — teeth whitening Jerusalem."
+    },
+    "pricing": {
+      "title": "Tarifs blanchiment dentaire Jérusalem | Sur devis | Dr Chiche",
+      "description": "Tarifs blanchiment dentaire à Jérusalem sur devis. Contactez le cabinet du Dr Chiche à la Mochava Guermanit : 054-2064625."
+    },
+    "contact": {
+      "title": "Contact — Cabinet dentaire Jérusalem | 054-2064625",
+      "description": "Contactez le cabinet dentaire du Dr Chiche à la Mochava Guermanit, Jérusalem. Téléphone, WhatsApp et formulaire — 054-2064625."
+    },
+    "about": {
+      "title": "À propos — Cabinet dentaire Mochava Guermanit | Dr Chiche Jérusalem",
+      "description": "Cabinet dentaire à Jérusalem, Mochava Guermanit. Dr Chiche et son assistante — blanchiment dentaire, nettoyage et esthétique."
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "pricing": "Tarifs",
+    "about": "À propos",
+    "contact": "Contact",
+    "book": "Réserver",
+    "call": "Appeler",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "Blanchiment dentaire à Jérusalem",
+    "subtitle": "Cabinet dentaire à la Mochava Guermanit. Dr Chiche et son assistante — blanchiment, nettoyage et esthétique dentaire. RDV : 054-2064625.",
+    "ctaBook": "Réserver ma séance",
+    "ctaWhatsApp": "WhatsApp gratuit",
+    "trustBadge": "Cabinet à la Mochava Guermanit · @_white___smile_"
+  },
+  "benefits": {
+    "title": "Pourquoi choisir notre cabinet à Jérusalem ?",
+    "items": [
+      {
+        "title": "Résultats visibles",
+        "description": "Blanchiment dentaire professionnel avec des résultats avant/après documentés sur Instagram."
+      },
+      {
+        "title": "100% sûr",
+        "description": "Protocole professionnel par le Dr Chiche dans un cabinet dentaire à Jérusalem."
+      },
+      {
+        "title": "Sans douleur",
+        "description": "Traitement confortable avec protection gingivale complète."
+      },
+      {
+        "title": "Mochava Guermanit",
+        "description": "Cabinet dentaire idéalement situé dans la Mochava Guermanit, au cœur de Jérusalem."
+      }
+    ]
+  },
+  "beforeAfter": {
+    "title": "Avant / Après — Blanchiment dentaire Jérusalem",
+    "subtitle": "Des résultats concrets — suivez @_white___smile_ sur Instagram",
+    "before": "Avant",
+    "after": "Après",
+    "disclaimer": "Résultats individuels. Photos de patients réels à Jérusalem."
+  },
+  "trust": {
+    "title": "Votre confiance, notre priorité",
+    "items": [
+      "Cabinet dentaire à la Mochava Guermanit",
+      "Dr Chiche et son assistante",
+      "Blanchiment dentaire professionnel",
+      "RDV : 054-2064625"
+    ]
+  },
+  "location": {
+    "title": "Nous sommes situés à Jérusalem",
+    "subtitle": "Mochava Guermanit — blanchiment dentaire Jérusalem",
+    "description": "Notre cabinet dentaire est situé à la Mochava Guermanit, Jérusalem. Que vous cherchiez un blanchiment des dents à Jérusalem, un teeth whitening Jerusalem ou un cabinet dentaire de confiance, le Dr Chiche vous accueille sur rendez-vous.",
+    "directions": "Obtenir l'itinéraire",
+    "keywords": "blanchiment dentaire Jérusalem · Mochava Guermanit · cabinet dentaire Jérusalem · Dr Chiche · @_white___smile_"
+  },
+  "reviews": {
+    "title": "Nos patients à Jérusalem",
+    "items": [
+      {
+        "name": "Sarah M.",
+        "text": "Meilleur blanchiment dentaire à Jérusalem ! Résultat incroyable avec le Dr Chiche.",
+        "rating": 5
+      },
+      {
+        "name": "David L.",
+        "text": "Cabinet professionnel à la Mochava Guermanit. Je recommande @_white___smile_.",
+        "rating": 5
+      },
+      {
+        "name": "Rachel K.",
+        "text": "Enfin un sourire blanc ! Le blanchiment des dents à Jérusalem n'a jamais été aussi simple.",
+        "rating": 5
+      }
+    ]
+  },
+  "cta": {
+    "title": "Prêt pour un sourire éclatant ?",
+    "subtitle": "Réservez votre blanchiment dentaire à Jérusalem — 054-2064625",
+    "book": "Réserver maintenant",
+    "whatsapp": "Écrire sur WhatsApp"
+  },
+  "servicesPage": {
+    "title": "Nos services dentaires",
+    "subtitle": "Cabinet dentaire Jérusalem, Mochava Guermanit — Dr Chiche",
+    "process": {
+      "title": "Le processus de blanchiment",
+      "steps": [
+        "Prise de rendez-vous au 054-2064625",
+        "Analyse de la teinte dentaire",
+        "Protection des gencives et préparation",
+        "Application du gel blanchissant professionnel",
+        "Résultat immédiat et conseils d'entretien"
+      ]
+    },
+    "duration": {
+      "title": "Durée du traitement",
+      "text": "Une séance de blanchiment dentaire à Jérusalem dure généralement entre 45 et 90 minutes. Résultats visibles dès la fin de la séance."
+    },
+    "safety": {
+      "title": "Sécurité & confort",
+      "text": "Le blanchiment des dents chez le Dr Chiche à la Mochava Guermanit est réalisé avec des protocoles professionnels, en toute sécurité pour l'émail dentaire."
+    },
+    "results": {
+      "title": "Résultats attendus",
+      "text": "Des résultats visibles dès la première séance. Suivez nos avant/après sur Instagram @_white___smile_."
+    }
+  },
+  "pricingPage": {
+    "title": "Tarifs blanchiment dentaire Jérusalem",
+    "subtitle": "Tarifs sur devis — contactez le cabinet au 054-2064625",
+    "consultation": "Devis gratuit par téléphone ou WhatsApp",
+    "packages": {
+      "basic": {
+        "name": "Basic",
+        "price": "Sur devis",
+        "features": [
+          "1 séance de blanchiment",
+          "Gel professionnel standard",
+          "Conseils d'entretien",
+          "Devis au 054-2064625"
+        ]
+      },
+      "premium": {
+        "name": "Premium",
+        "price": "Sur devis",
+        "features": [
+          "1 séance renforcée",
+          "Gel premium",
+          "Kit entretien maison",
+          "Devis au 054-2064625"
+        ],
+        "popular": true
+      },
+      "ultra": {
+        "name": "Ultra Whitening",
+        "price": "Sur devis",
+        "features": [
+          "Traitement ultra blanchissant",
+          "Protocole personnalisé",
+          "Suivi personnalisé",
+          "Devis au 054-2064625"
+        ]
+      }
+    },
+    "popular": "Le plus populaire",
+    "bookPackage": "Demander un devis"
+  },
+  "contactPage": {
+    "title": "Contactez-nous",
+    "subtitle": "Cabinet dentaire Jérusalem — Mochava Guermanit — 054-2064625",
+    "form": {
+      "name": "Nom complet",
+      "phone": "Téléphone",
+      "message": "Votre message",
+      "submit": "Envoyer via WhatsApp",
+      "placeholderMessage": "Je souhaite un rendez-vous pour un blanchiment dentaire à Jérusalem..."
+    },
+    "info": {
+      "title": "Informations de contact",
+      "address": "Adresse",
+      "phone": "Téléphone",
+      "instagram": "Instagram",
+      "hours": "Rendez-vous"
+    }
+  },
+  "aboutPage": {
+    "title": "Cabinet dentaire à Jérusalem — Dr Chiche",
+    "who": {
+      "title": "Qui sommes-nous ?",
+      "text": "Cabinet dentaire à la Mochava Guermanit, Jérusalem. Le Dr Chiche et son assistante accueillent leurs patients pour des soins dentaires de qualité, avec une spécialité en blanchiment dentaire et esthétique."
+    },
+    "where": {
+      "title": "Où sommes-nous ?",
+      "text": "Nous sommes situés à Jérusalem, dans la Mochava Guermanit (Colony allemande). Notre cabinet est facilement accessible. Si vous recherchez un blanchiment des dents Jérusalem ou teeth whitening Jerusalem, vous êtes au bon endroit."
+    },
+    "what": {
+      "title": "Que faisons-nous ?",
+      "text": "Blanchiment dentaire professionnel, nettoyage dentaire et esthétique dentaire. Des résultats avant/après visibles sur notre Instagram @_white___smile_."
+    },
+    "why": {
+      "title": "Pourquoi nous choisir ?",
+      "text": "Un cabinet local à Jérusalem, un praticien dédié et des résultats concrets. Blanchiment dentaire Jérusalem : c'est notre expertise."
+    },
+    "authority": {
+      "title": "Notre engagement à Jérusalem",
+      "text": "Cabinet dentaire à la Mochava Guermanit, nous servons les résidents de Jérusalem, les touristes et la communauté francophone. RDV et informations : 054-2064625. Suivez-nous sur Instagram @_white___smile_."
+    }
+  },
+  "footer": {
+    "tagline": "Blanchiment dentaire & soins dentaires — Mochava Guermanit, Jérusalem",
+    "rights": "Tous droits réservés.",
+    "nap": "Cabinet dentaire à Jérusalem — Mochava Guermanit — 054-2064625"
+  },
+  "whatsapp": {
+    "defaultMessage": "Bonjour, je souhaite un rendez-vous au cabinet dentaire (blanchiment) à Jérusalem. Merci.",
+    "stickyLabel": "WhatsApp"
+  }
+}

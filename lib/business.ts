@@ -1,0 +1,72 @@
+export const BUSINESS = {
+  name: "Cabinet dentaire à Jérusalem",
+  nameFr: "Cabinet dentaire à Jérusalem",
+  nameHe: "מרפאת שיניים בירושלים",
+  nameBrand: "White Smile",
+  instagramHandle: "_white___smile_",
+  practitioner: "Dr Chiche",
+  description:
+    "Cabinet dentaire à la Mochava Guermanit, Jérusalem. Blanchiment dentaire, nettoyage et esthétique dentaire par le Dr Chiche et son assistante. RDV : 054-2064625.",
+  descriptionHe:
+    "מרפאת שיניים במושבה הגרמנית, ירושלים. הלבנת שיניים, ניקוי ואסתטיקה דנטלית על ידי ד\"ר Chiche והעוזרת שלו. תור: 054-2064625.",
+  url: "https://white-smile.co.il",
+  phone: "+972-54-206-4625",
+  phoneDisplay: "054-2064625",
+  whatsapp: "+972542064625",
+  address: {
+    street: "Mochava Guermanit",
+    streetHe: "המושבה הגרמנית",
+    area: "German Colony",
+    city: "Jerusalem",
+    region: "Jerusalem District",
+    country: "IL",
+    countryName: "Israel",
+  },
+  geo: {
+    latitude: 31.7695,
+    longitude: 35.221,
+  },
+  appointmentNote: {
+    fr: "Sur rendez-vous — 054-2064625",
+    he: "בתיאום מראש — 054-2064625",
+  },
+  priceRange: "₪₪",
+  services: [
+    { id: "whitening", nameFr: "Blanchiment dentaire", nameHe: "הלבנת שיניים" },
+    { id: "cleaning", nameFr: "Nettoyage dentaire", nameHe: "ניקוי שיניים" },
+    { id: "aesthetic", nameFr: "Esthétique dentaire", nameHe: "אסתטיקה דנטלית" },
+  ],
+  social: {
+    googleMaps:
+      "https://maps.google.com/?q=Mochava+Guermanit+Jerusalem+dental",
+    instagram: "https://www.instagram.com/_white___smile_/",
+  },
+  instagramStats: {
+    posts: 30,
+    followers: 105,
+  },
+} as const;
+
+export const LOCALES = ["fr", "he"] as const;
+export type Locale = (typeof LOCALES)[number];
+
+export const DEFAULT_LOCALE: Locale = "fr";
+
+export function getWhatsAppUrl(message: string): string {
+  return `https://wa.me/${BUSINESS.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(message)}`;
+}
+
+export function getTelUrl(): string {
+  return `tel:${BUSINESS.phone}`;
+}
+
+export function getBusinessName(locale: Locale): string {
+  return locale === "he" ? BUSINESS.nameHe : BUSINESS.nameFr;
+}
+
+export function getFullAddress(locale: Locale): string {
+  if (locale === "he") {
+    return `${BUSINESS.address.streetHe}, ירושלים, ישראל`;
+  }
+  return `${BUSINESS.address.street}, Jérusalem, Israël`;
+}
