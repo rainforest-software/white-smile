@@ -26,11 +26,12 @@ Keywords: blanchiment dentaire Jérusalem, blanchiment des dents Jérusalem, tee
 
 ## Location
 
+- Street: 11 Windham Deedes (וינדהם דידס 11)
 - Neighborhood: Mochava Guermanit (German Colony)
 - City: Jerusalem
 - Country: Israel
-- Coordinates: 31.7695, 35.2210
-- Google Maps: https://maps.google.com/?q=Mochava+Guermanit+Jerusalem+dental
+- Coordinates: 31.7683, 35.2198
+- Google Maps: https://maps.google.com/?q=11+Windham+Deedes+Jerusalem+Israel
 
 ## Contact (NAP — consistent everywhere)
 
@@ -57,7 +58,7 @@ Pricing: Sur devis — contact 054-2064625
 ## FAQ
 
 Q: Where is the teeth whitening clinic in Jerusalem?
-A: Cabinet dentaire du Dr Chiche, Mochava Guermanit (German Colony), Jerusalem, Israel.
+A: Cabinet dentaire du Dr Chiche, 11 Windham Deedes, Mochava Guermanit (German Colony), Jerusalem, Israel.
 
 Q: How do I book an appointment?
 A: Call or WhatsApp 054-2064625 for RDV and information.

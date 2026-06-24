@@ -14,8 +14,10 @@ export const BUSINESS = {
   phoneDisplay: "054-2064625",
   whatsapp: "+972542064625",
   address: {
-    street: "Mochava Guermanit",
-    streetHe: "המושבה הגרמנית",
+    street: "11 Windham Deedes",
+    streetHe: "וינדהם דידס 11",
+    neighborhood: "Mochava Guermanit",
+    neighborhoodHe: "המושבה הגרמנית",
     area: "German Colony",
     city: "Jerusalem",
     region: "Jerusalem District",
@@ -23,8 +25,8 @@ export const BUSINESS = {
     countryName: "Israel",
   },
   geo: {
-    latitude: 31.7695,
-    longitude: 35.221,
+    latitude: 31.7683,
+    longitude: 35.2198,
   },
   appointmentNote: {
     fr: "Sur rendez-vous — 054-2064625",
@@ -38,7 +40,7 @@ export const BUSINESS = {
   ],
   social: {
     googleMaps:
-      "https://maps.google.com/?q=Mochava+Guermanit+Jerusalem+dental",
+      "https://maps.google.com/?q=11+Windham+Deedes+Jerusalem+Israel",
     instagram: "https://www.instagram.com/_white___smile_/",
   },
   instagramStats: {
@@ -69,4 +71,11 @@ export function getFullAddress(locale: Locale): string {
     return `${BUSINESS.address.streetHe}, ירושלים, ישראל`;
   }
   return `${BUSINESS.address.street}, Jérusalem, Israël`;
+}
+
+export function getFullAddressWithNeighborhood(locale: Locale): string {
+  if (locale === "he") {
+    return `${BUSINESS.address.streetHe}, ${BUSINESS.address.neighborhoodHe}, ירושלים`;
+  }
+  return `${BUSINESS.address.street}, ${BUSINESS.address.neighborhood}, Jérusalem`;
 }

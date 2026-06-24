@@ -28,6 +28,7 @@ export function JsonLd({ locale }: { locale: Locale }) {
       addressLocality: BUSINESS.address.city,
       addressRegion: BUSINESS.address.region,
       addressCountry: BUSINESS.address.country,
+      description: BUSINESS.address.neighborhood,
     },
     geo: {
       "@type": "GeoCoordinates",

@@ -16,15 +16,16 @@
   "priceRange": "₪₪",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Mochava Guermanit",
+    "streetAddress": "11 Windham Deedes",
     "addressLocality": "Jerusalem",
     "addressRegion": "Jerusalem District",
-    "addressCountry": "IL"
+    "addressCountry": "IL",
+    "addressLocality2": "Mochava Guermanit (German Colony)"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 31.7695,
-    "longitude": 35.221
+    "latitude": 31.7683,
+    "longitude": 35.2198
   },
   "employee": {
     "@type": "Person",
@@ -62,7 +63,7 @@
   },
   "sameAs": [
     "https://www.instagram.com/_white___smile_/",
-    "https://maps.google.com/?q=Mochava+Guermanit+Jerusalem+dental"
+    "https://maps.google.com/?q=11+Windham+Deedes+Jerusalem+Israel"
   ],
   "contactPoint": {
     "@type": "ContactPoint",
