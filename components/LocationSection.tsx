@@ -33,8 +33,8 @@ export function LocationSection({ locale }: { locale: Locale }) {
 
           <div className="overflow-hidden rounded-2xl bg-slate-800">
             <iframe
-              title="Cabinet dentaire Mochava Guermanit Jerusalem"
-              src={`https://maps.google.com/maps?q=${BUSINESS.geo.latitude},${BUSINESS.geo.longitude}&z=15&output=embed`}
+              title="Cabinet dentaire White Smile — 11 Windham Deedes, Jérusalem"
+              src="https://maps.google.com/maps?q=11+Windham+Deedes+Jerusalem+Israel&z=16&output=embed"
               className="h-64 w-full border-0 lg:h-full"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
