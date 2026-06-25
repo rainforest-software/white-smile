@@ -14,21 +14,23 @@ const heebo = Heebo({
   subsets: ["hebrew", "latin"],
   weight: ["300", "400", "500", "600", "700"],
   variable: "--font-heebo",
-  display: "swap",
+  // "block" prevents the flash of fallback font (FOUT) that causes
+  // different rendering on iOS vs Android while the webfont loads
+  display: "block",
 });
 
 const inter = Inter({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
   variable: "--font-inter",
-  display: "swap",
+  display: "block",
 });
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700", "800"],
   variable: "--font-playfair",
-  display: "swap",
+  display: "block",
 });
 
 export function generateStaticParams() {

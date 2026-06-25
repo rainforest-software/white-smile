@@ -9,12 +9,26 @@
 
 html {
   scroll-behavior: smooth;
+  /* Prevent iOS from auto-scaling text in landscape or small containers */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
   font-family: var(--font-inter), var(--font-heebo), system-ui, sans-serif;
+  /* Consistent font rendering across iOS and Android */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-smoothing: antialiased;
+  /* Improve ligatures and kerning */
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+
+/* Ensure display/serif font inherits smoothing consistently */
+.font-display {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
