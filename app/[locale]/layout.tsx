@@ -7,7 +7,7 @@ import { Footer } from "@/components/Footer";
 import { StickyCTA } from "@/components/StickyCTA";
 import { JsonLd } from "@/components/JsonLd";
 import { type Locale } from "@/lib/business";
-import { Heebo, Inter } from "next/font/google";
+import { Heebo, Inter, Playfair_Display } from "next/font/google";
 import "../globals.css";
 
 const heebo = Heebo({
@@ -21,6 +21,13 @@ const inter = Inter({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
   variable: "--font-inter",
+  display: "swap",
+});
+
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-playfair",
   display: "swap",
 });
 
@@ -47,7 +54,7 @@ export default async function LocaleLayout({
   const fontClass = locale === "he" ? heebo.className : inter.className;
 
   return (
-    <html lang={locale} dir={locale === "he" ? "rtl" : "ltr"} className={`${heebo.variable} ${inter.variable}`}>
+    <html lang={locale} dir={locale === "he" ? "rtl" : "ltr"} className={`${heebo.variable} ${inter.variable} ${playfair.variable}`}>
       <head>
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="icon" href="/favicon.ico" sizes="32x32" />
@@ -55,7 +62,7 @@ export default async function LocaleLayout({
         <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Information" />
         <link rel="alternate" type="application/json" href="/structured-data.json" title="Structured Data" />
       </head>
-      <body className={`min-h-screen bg-white pb-20 md:pb-0 ${fontClass}`}>
+      <body className={`min-h-screen bg-cream pb-20 md:pb-0 ${fontClass}`}>
         <NextIntlClientProvider messages={messages}>
           <JsonLd locale={locale as Locale} />
           <Header />

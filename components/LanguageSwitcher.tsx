@@ -14,16 +14,16 @@ export function LanguageSwitcher() {
   const pathname = usePathname();
 
   return (
-    <div className="flex items-center gap-1 rounded-full border border-slate-200 bg-white p-1">
+    <div className="flex items-center border border-stone-200 bg-white">
       {(["fr", "he"] as Locale[]).map((loc) => (
         <Link
           key={loc}
           href={pathname}
           locale={loc}
-          className={`rounded-full px-3 py-1 text-sm font-medium transition-colors ${
+          className={`px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider transition-colors ${
             locale === loc
-              ? "bg-brand-600 text-white"
-              : "text-slate-600 hover:text-brand-600"
+              ? "bg-brand-900 text-white"
+              : "text-stone-500 hover:text-brand-900"
           }`}
           aria-current={locale === loc ? "true" : undefined}
           hrefLang={loc}

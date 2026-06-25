@@ -3,8 +3,12 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #0f172a;
+  --background: #FDFCF8;
+  --foreground: #1c2030;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
@@ -12,6 +16,7 @@ body {
   background: var(--background);
   font-family: var(--font-inter), var(--font-heebo), system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 @layer utilities {

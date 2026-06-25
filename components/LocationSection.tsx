@@ -7,31 +7,39 @@ export function LocationSection({ locale }: { locale: Locale }) {
   const t = useTranslations("location");
 
   return (
-    <section className="bg-slate-900 py-16 text-white md:py-20" id="location">
+    <section className="bg-brand-950 py-16 text-white md:py-20" id="location">
       <div className="mx-auto max-w-6xl px-4">
-        <h2 className="text-3xl font-bold md:text-4xl">{t("title")}</h2>
-        <p className="mt-2 text-lg text-slate-300">{t("subtitle")}</p>
-        <p className="mt-6 max-w-3xl leading-relaxed text-slate-300">
+        <div className="flex items-center gap-3">
+          <span className="h-px w-8 bg-gold-500" aria-hidden="true" />
+          <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-gold-400">
+            Localisation
+          </span>
+        </div>
+        <h2 className="mt-4 font-display text-3xl font-bold text-white md:text-4xl">{t("title")}</h2>
+        <p className="mt-2 text-stone-400">{t("subtitle")}</p>
+        <p className="mt-5 max-w-2xl text-sm leading-relaxed text-stone-400">
           {t("description")}
         </p>
 
-        <div className="mt-8 grid gap-8 lg:grid-cols-2">
+        <div className="mt-10 grid gap-8 lg:grid-cols-2">
           <address className="not-italic">
-            <p className="font-semibold text-white">{getBusinessName(locale)}</p>
-            <p className="mt-2 text-slate-300">{getFullAddress(locale)}</p>
-            <p className="mt-2 text-slate-300">{BUSINESS.phoneDisplay}</p>
-            <p className="mt-1 text-sm text-slate-400">{BUSINESS.practitioner}</p>
+            <p className="text-xs font-semibold uppercase tracking-widest text-gold-400">
+              {getBusinessName(locale)}
+            </p>
+            <p className="mt-3 text-stone-300">{getFullAddress(locale)}</p>
+            <p className="mt-2 text-stone-300">{BUSINESS.phoneDisplay}</p>
+            <p className="mt-1 text-xs text-stone-500">{BUSINESS.practitioner}</p>
             <a
               href={BUSINESS.social.googleMaps}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 inline-block rounded-full bg-brand-600 px-6 py-2 text-sm font-semibold transition hover:bg-brand-500"
+              className="mt-6 inline-flex border border-gold-500/50 px-6 py-2.5 text-[11px] font-semibold uppercase tracking-widest text-gold-400 transition hover:border-gold-400 hover:text-gold-300"
             >
               {t("directions")}
             </a>
           </address>
 
-          <div className="overflow-hidden rounded-2xl bg-slate-800">
+          <div className="overflow-hidden border border-white/10">
             <iframe
               title="Cabinet dentaire White Smile — 11 Windham Deedes, Jérusalem"
               src="https://maps.google.com/maps?q=11+Windham+Deedes+Jerusalem+Israel&z=16&output=embed"
@@ -42,7 +50,7 @@ export function LocationSection({ locale }: { locale: Locale }) {
           </div>
         </div>
 
-        <p className="mt-8 text-sm text-slate-400">{t("keywords")}</p>
+        <p className="mt-8 text-xs text-stone-600">{t("keywords")}</p>
       </div>
     </section>
   );
