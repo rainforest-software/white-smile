@@ -19,7 +19,7 @@ export function ReviewsSection() {
         </div>
 
         <div className="mt-12 grid gap-6 md:grid-cols-3">
-          {items.map((item, idx) => (
+          {items.map((item) => (
             <blockquote
               key={item.name}
               className="relative flex flex-col border border-stone-200 bg-white p-8"
