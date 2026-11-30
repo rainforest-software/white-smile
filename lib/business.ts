@@ -65,8 +65,12 @@ export function getTelUrl(): string {
   return `tel:${BUSINESS.phone}`;
 }
 
-export function getBusinessName(_locale: Locale): string {
-  return BUSINESS.gbpName;
+export function getBusinessName(locale: Locale): string {
+  const names: Record<Locale, string> = {
+    fr: BUSINESS.gbpName,
+    he: BUSINESS.gbpName,
+  };
+  return names[locale];
 }
 
 export function getFullAddress(locale: Locale): string {
