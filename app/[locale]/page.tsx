@@ -4,7 +4,6 @@ import { BenefitsSection } from "@/components/BenefitsSection";
 import { BeforeAfterSection } from "@/components/BeforeAfterSection";
 import { TrustSection } from "@/components/TrustSection";
 import { LocationSection } from "@/components/LocationSection";
-import { ReviewsSection } from "@/components/ReviewsSection";
 import { CTASection } from "@/components/CTASection";
 import { generatePageMetadata, getStaticParams } from "@/lib/seo";
 import { type Locale } from "@/lib/business";
@@ -36,7 +35,6 @@ export default async function HomePage({
       <BeforeAfterSection />
       <TrustSection />
       <LocationSection locale={locale as Locale} />
-      <ReviewsSection />
       <CTASection />
     </>
   );

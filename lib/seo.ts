@@ -44,20 +44,11 @@ export async function generatePageMetadata(
       siteName: BUSINESS.name,
       locale: locale === "fr" ? "fr_FR" : "he_IL",
       type: "website",
-      images: [
-        {
-          url: "/og-image.jpg",
-          width: 1200,
-          height: 630,
-          alt: title,
-        },
-      ],
     },
     twitter: {
-      card: "summary_large_image",
+      card: "summary",
       title,
       description,
-      images: ["/og-image.jpg"],
     },
     robots: {
       index: true,

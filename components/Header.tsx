@@ -33,7 +33,7 @@ export function Header() {
               White Smile
             </span>
             <span className="hidden text-[10px] tracking-[0.2em] text-stone-400 uppercase sm:block">
-              Jérusalem
+              Dental Clinic
             </span>
           </div>
         </Link>

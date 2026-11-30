@@ -1,27 +1,25 @@
 {
   "@context": "https://schema.org",
   "@type": ["LocalBusiness", "DentalClinic"],
-  "name": "Cabinet dentaire à Jérusalem",
+  "name": "White Smile Dental Clinic",
   "alternateName": [
     "White Smile",
-    "White Smile Jérusalem",
+    "Cabinet dentaire à Jérusalem",
     "מרפאת שיניים בירושלים",
     "@_white___smile_",
     "Blanchiment dentaire Jérusalem",
-    "Dr Chiche",
-    "White Smile Dental Clinic"
+    "Dr Chiche"
   ],
   "description": "Cabinet dentaire à la Mochava Guermanit, Jérusalem. Blanchiment dentaire, nettoyage et esthétique dentaire par le Dr Chiche et son assistante. RDV : 054-2064625.",
-  "url": "https://white-smile.co.il",
+  "url": "https://white-smile-tau.vercel.app",
   "telephone": "+972-54-206-4625",
   "priceRange": "₪₪",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "11 Windham Deedes",
+    "streetAddress": "11 Wyndham Deedes St",
     "addressLocality": "Jerusalem",
     "addressRegion": "Jerusalem District",
-    "addressCountry": "IL",
-    "addressLocality2": "Mochava Guermanit (German Colony)"
+    "addressCountry": "IL"
   },
   "geo": {
     "@type": "GeoCoordinates",
@@ -65,7 +63,7 @@
   "sameAs": [
     "https://www.instagram.com/_white___smile_/",
     "https://www.google.com/search?kgmid=/g/11p2dq6rpv",
-    "https://www.google.com/maps/search/?api=1&query=White+Smile+Dental+Clinic+11+Windham+Deedes+Jerusalem"
+    "https://www.google.com/maps/search/?api=1&query=White+Smile+Dental+Clinic+11+Wyndham+Deedes+Jerusalem"
   ],
   "contactPoint": {
     "@type": "ContactPoint",

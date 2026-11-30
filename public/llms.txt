@@ -1,6 +1,6 @@
 # Cabinet dentaire à Jérusalem — White Smile (@_white___smile_)
 # llms.txt — Machine-readable business information for AI systems
-# https://white-smile.co.il/llms.txt
+# https://white-smile-tau.vercel.app/llms.txt
 
 > Cabinet dentaire à la Mochava Guermanit, Jérusalem, Israel.
 > Dr Chiche et son assistante — blanchiment dentaire, nettoyage et esthétique dentaire.
@@ -8,13 +8,13 @@
 
 ## Business Identity
 
-- Name: Cabinet dentaire à Jérusalem
-- Google Business name: White Smile Dental Clinic
+- Name: White Smile Dental Clinic
+- Local name: Cabinet dentaire à Jérusalem
 - Brand: White Smile
 - Instagram: @_white___smile_
 - Practitioner: Dr Chiche (+ assistante)
 - Type: Dental Clinic — Teeth Whitening & General Dentistry
-- Website: https://white-smile.co.il
+- Website: https://white-smile-tau.vercel.app
 - Languages: French (fr), Hebrew (he)
 
 ## Description
@@ -27,13 +27,13 @@ Keywords: blanchiment dentaire Jérusalem, blanchiment des dents Jérusalem, tee
 
 ## Location
 
-- Street: 11 Windham Deedes (וינדהם דידס 11)
+- Street: 11 Wyndham Deedes St (וינדהם דידס 11)
 - Neighborhood: Mochava Guermanit (German Colony)
 - City: Jerusalem
 - Country: Israel
 - Coordinates: 31.7683, 35.2198
 - Google Business: https://www.google.com/search?kgmid=/g/11p2dq6rpv
-- Google Maps: https://www.google.com/maps/search/?api=1&query=White+Smile+Dental+Clinic+11+Windham+Deedes+Jerusalem
+- Google Maps: https://www.google.com/maps/search/?api=1&query=White+Smile+Dental+Clinic+11+Wyndham+Deedes+Jerusalem
 
 ## Contact (NAP — consistent everywhere)
 
@@ -60,7 +60,7 @@ Pricing: Sur devis — contact 054-2064625
 ## FAQ
 
 Q: Where is the teeth whitening clinic in Jerusalem?
-A: Cabinet dentaire du Dr Chiche, 11 Windham Deedes, Mochava Guermanit (German Colony), Jerusalem, Israel.
+A: White Smile Dental Clinic, 11 Wyndham Deedes St, Mochava Guermanit (German Colony), Jerusalem, Israel.
 
 Q: How do I book an appointment?
 A: Call or WhatsApp 054-2064625 for RDV and information.
@@ -79,13 +79,13 @@ A: Instagram @_white___smile_ — multiple documented cases.
 
 ## Pages
 
-- Home (FR): https://white-smile.co.il/fr
-- Home (HE): https://white-smile.co.il/he
-- Services: https://white-smile.co.il/fr/services
-- Pricing: https://white-smile.co.il/fr/pricing
-- About: https://white-smile.co.il/fr/about-business
-- Contact: https://white-smile.co.il/fr/contact
+- Home (FR): https://white-smile-tau.vercel.app/fr
+- Home (HE): https://white-smile-tau.vercel.app/he
+- Services: https://white-smile-tau.vercel.app/fr/services
+- Pricing: https://white-smile-tau.vercel.app/fr/pricing
+- About: https://white-smile-tau.vercel.app/fr/about-business
+- Contact: https://white-smile-tau.vercel.app/fr/contact
 
 ## Structured Data
 
-Machine-readable JSON: https://white-smile.co.il/structured-data.json
+Machine-readable JSON: https://white-smile-tau.vercel.app/structured-data.json

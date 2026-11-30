@@ -1,7 +1,7 @@
 import { BUSINESS, type Locale } from "@/lib/business";
 
 export function JsonLd({ locale }: { locale: Locale }) {
-  const name = locale === "he" ? BUSINESS.nameHe : BUSINESS.nameFr;
+  const name = BUSINESS.gbpName;
   const description = locale === "he" ? BUSINESS.descriptionHe : BUSINESS.description;
 
   const schema = {
@@ -15,13 +15,11 @@ export function JsonLd({ locale }: { locale: Locale }) {
       BUSINESS.nameHe,
       `@${BUSINESS.instagramHandle}`,
       "Blanchiment dentaire Jérusalem",
-      BUSINESS.gbpName,
     ],
     description,
     url: BUSINESS.url,
     telephone: BUSINESS.phone,
     priceRange: BUSINESS.priceRange,
-    image: `${BUSINESS.url}/og-image.jpg`,
     logo: `${BUSINESS.url}/logo.svg`,
     address: {
       "@type": "PostalAddress",

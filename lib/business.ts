@@ -1,5 +1,5 @@
 export const BUSINESS = {
-  name: "Cabinet dentaire à Jérusalem",
+  name: "White Smile Dental Clinic",
   nameFr: "Cabinet dentaire à Jérusalem",
   nameHe: "מרפאת שיניים בירושלים",
   nameBrand: "White Smile",
@@ -9,12 +9,12 @@ export const BUSINESS = {
     "Cabinet dentaire à la Mochava Guermanit, Jérusalem. Blanchiment dentaire, nettoyage et esthétique dentaire par le Dr Chiche et son assistante. RDV : 054-2064625.",
   descriptionHe:
     "מרפאת שיניים במושבה הגרמנית, ירושלים. הלבנת שיניים, ניקוי ואסתטיקה דנטלית על ידי ד\"ר Chiche והעוזרת שלו. תור: 054-2064625.",
-  url: "https://white-smile.co.il",
+  url: "https://white-smile-tau.vercel.app",
   phone: "+972-54-206-4625",
   phoneDisplay: "054-2064625",
   whatsapp: "+972542064625",
   address: {
-    street: "11 Windham Deedes",
+    street: "11 Wyndham Deedes St",
     streetHe: "וינדהם דידס 11",
     neighborhood: "Mochava Guermanit",
     neighborhoodHe: "המושבה הגרמנית",
@@ -42,7 +42,7 @@ export const BUSINESS = {
   googleKgmid: "/g/11p2dq6rpv",
   social: {
     googleMaps:
-      "https://www.google.com/maps/search/?api=1&query=White+Smile+Dental+Clinic+11+Windham+Deedes+Jerusalem",
+      "https://www.google.com/maps/search/?api=1&query=White+Smile+Dental+Clinic+11+Wyndham+Deedes+Jerusalem",
     googleBusiness: "https://www.google.com/search?kgmid=/g/11p2dq6rpv",
     instagram: "https://www.instagram.com/_white___smile_/",
   },
@@ -65,8 +65,8 @@ export function getTelUrl(): string {
   return `tel:${BUSINESS.phone}`;
 }
 
-export function getBusinessName(locale: Locale): string {
-  return locale === "he" ? BUSINESS.nameHe : BUSINESS.nameFr;
+export function getBusinessName(_locale: Locale): string {
+  return BUSINESS.gbpName;
 }
 
 export function getFullAddress(locale: Locale): string {
