@@ -15,6 +15,7 @@ export function JsonLd({ locale }: { locale: Locale }) {
       BUSINESS.nameHe,
       `@${BUSINESS.instagramHandle}`,
       "Blanchiment dentaire Jérusalem",
+      BUSINESS.gbpName,
     ],
     description,
     url: BUSINESS.url,
@@ -60,7 +61,11 @@ export function JsonLd({ locale }: { locale: Locale }) {
         },
       })),
     },
-    sameAs: [BUSINESS.social.instagram, BUSINESS.social.googleMaps],
+    sameAs: [
+      BUSINESS.social.instagram,
+      BUSINESS.social.googleBusiness,
+      BUSINESS.social.googleMaps,
+    ],
     areaServed: {
       "@type": "City",
       name: "Jerusalem",

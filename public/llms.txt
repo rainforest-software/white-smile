@@ -9,6 +9,7 @@
 ## Business Identity
 
 - Name: Cabinet dentaire à Jérusalem
+- Google Business name: White Smile Dental Clinic
 - Brand: White Smile
 - Instagram: @_white___smile_
 - Practitioner: Dr Chiche (+ assistante)
@@ -31,7 +32,8 @@ Keywords: blanchiment dentaire Jérusalem, blanchiment des dents Jérusalem, tee
 - City: Jerusalem
 - Country: Israel
 - Coordinates: 31.7683, 35.2198
-- Google Maps: https://maps.google.com/?q=11+Windham+Deedes+Jerusalem+Israel
+- Google Business: https://www.google.com/search?kgmid=/g/11p2dq6rpv
+- Google Maps: https://www.google.com/maps/search/?api=1&query=White+Smile+Dental+Clinic+11+Windham+Deedes+Jerusalem
 
 ## Contact (NAP — consistent everywhere)
 

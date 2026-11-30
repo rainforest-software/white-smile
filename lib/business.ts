@@ -38,9 +38,12 @@ export const BUSINESS = {
     { id: "cleaning", nameFr: "Nettoyage dentaire", nameHe: "ניקוי שיניים" },
     { id: "aesthetic", nameFr: "Esthétique dentaire", nameHe: "אסתטיקה דנטלית" },
   ],
+  gbpName: "White Smile Dental Clinic",
+  googleKgmid: "/g/11p2dq6rpv",
   social: {
     googleMaps:
-      "https://maps.google.com/?q=11+Windham+Deedes+Jerusalem+Israel",
+      "https://www.google.com/maps/search/?api=1&query=White+Smile+Dental+Clinic+11+Windham+Deedes+Jerusalem",
+    googleBusiness: "https://www.google.com/search?kgmid=/g/11p2dq6rpv",
     instagram: "https://www.instagram.com/_white___smile_/",
   },
   instagramStats: {

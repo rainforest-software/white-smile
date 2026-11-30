@@ -41,8 +41,8 @@ export function LocationSection({ locale }: { locale: Locale }) {
 
           <div className="overflow-hidden border border-white/10">
             <iframe
-              title="Cabinet dentaire White Smile — 11 Windham Deedes, Jérusalem"
-              src="https://maps.google.com/maps?q=11+Windham+Deedes+Jerusalem+Israel&z=16&output=embed"
+              title="White Smile Dental Clinic — 11 Windham Deedes, Jérusalem"
+              src="https://maps.google.com/maps?q=White+Smile+Dental+Clinic,+11+Windham+Deedes,+Jerusalem&z=17&output=embed"
               className="h-64 w-full border-0 lg:h-full"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
