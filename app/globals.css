@@ -27,21 +27,31 @@ body {
   font-feature-settings: "kern" 1, "liga" 1;
 }
 
-/* French display titles and buttons: Barlow Condensed, one weight.
-   Hebrew falls through to Heebo — a Latin condensed face has no Hebrew glyphs. */
+/* French titles: Cormorant Garamond. Hebrew titles: Frank Ruhl Libre. */
 .font-display {
-  font-weight: 400;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: 0;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 html[lang="he"] .font-display {
-  font-family: var(--font-heebo), sans-serif;
-  font-weight: 300;
+  font-family: var(--font-frank), serif;
+  font-weight: 500;
   letter-spacing: 0;
-  text-transform: none;
+}
+
+/* Buttons and short labels stay in the body sans. */
+.font-ui {
+  font-family: var(--font-inter), var(--font-heebo), system-ui, sans-serif;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+html[lang="he"] .font-ui {
+  font-family: var(--font-heebo), sans-serif;
+  letter-spacing: 0.04em;
 }
 
 :focus-visible {
@@ -67,10 +77,6 @@ html[lang="he"] .font-display {
     rgb(20 34 78 / 0.08) 68%,
     rgb(20 34 78 / 0.35) 100%
   );
-}
-
-.hero-photo {
-  object-position: 90% 48%;
 }
 
 [dir="rtl"] .hero-photo {

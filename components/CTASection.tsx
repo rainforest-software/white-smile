@@ -18,7 +18,7 @@ export function CTASection() {
           href={getWhatsAppUrl(tWa("defaultMessage"))}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-8 inline-flex bg-gold-500 px-7 py-3.5 font-display text-sm tracking-[0.16em] text-brand-950 transition hover:bg-gold-400"
+          className="mt-8 inline-flex bg-gold-500 px-7 py-3.5 font-ui text-sm tracking-[0.16em] text-brand-950 transition hover:bg-gold-400"
         >
           {t("book")}
         </a>

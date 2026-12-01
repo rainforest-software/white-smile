@@ -7,7 +7,7 @@ import { Footer } from "@/components/Footer";
 import { StickyCTA } from "@/components/StickyCTA";
 import { JsonLd } from "@/components/JsonLd";
 import { type Locale } from "@/lib/business";
-import { Barlow_Condensed, Heebo, Inter } from "next/font/google";
+import { Cormorant_Garamond, Frank_Ruhl_Libre, Heebo, Inter } from "next/font/google";
 import "../globals.css";
 
 const heebo = Heebo({
@@ -26,10 +26,17 @@ const inter = Inter({
   display: "block",
 });
 
-const barlow = Barlow_Condensed({
+const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["400"],
-  variable: "--font-barlow",
+  weight: ["500", "600", "700"],
+  variable: "--font-cormorant",
+  display: "block",
+});
+
+const frankRuhl = Frank_Ruhl_Libre({
+  subsets: ["hebrew", "latin"],
+  weight: ["400", "500", "700"],
+  variable: "--font-frank",
   display: "block",
 });
 
@@ -56,7 +63,7 @@ export default async function LocaleLayout({
   const fontClass = locale === "he" ? heebo.className : inter.className;
 
   return (
-    <html lang={locale} dir={locale === "he" ? "rtl" : "ltr"} className={`${heebo.variable} ${inter.variable} ${barlow.variable}`}>
+    <html lang={locale} dir={locale === "he" ? "rtl" : "ltr"} className={`${heebo.variable} ${inter.variable} ${cormorant.variable} ${frankRuhl.variable}`}>
       <head>
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="icon" href="/favicon.ico" sizes="32x32" />

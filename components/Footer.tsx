@@ -18,7 +18,7 @@ export function Footer({ locale }: { locale: Locale }) {
     <footer className="bg-brand-950 text-stone-400">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 md:grid-cols-3">
         <div className="text-start">
-          <p className="font-display text-2xl tracking-[0.14em] text-cream">
+          <p className="font-display text-3xl text-cream">
             {getBusinessName(locale)}
           </p>
           <p className="mt-4 text-sm leading-relaxed text-stone-400">{t("tagline")}</p>

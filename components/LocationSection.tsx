@@ -29,7 +29,7 @@ export function LocationSection({ locale }: { locale: Locale }) {
               href={BUSINESS.social.googleMaps}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-6 inline-flex border border-gold-500 px-6 py-2.5 font-display text-sm tracking-[0.14em] text-gold-400 transition hover:bg-gold-500 hover:text-brand-950"
+              className="mt-6 inline-flex border border-gold-500 px-6 py-2.5 font-ui text-sm tracking-[0.14em] text-gold-400 transition hover:bg-gold-500 hover:text-brand-950"
             >
               {t("directions")}
             </a>

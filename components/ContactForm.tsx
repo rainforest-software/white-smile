@@ -67,7 +67,7 @@ export function ContactForm({ locale }: { locale: Locale }) {
         </div>
         <button
           type="submit"
-          className="w-full bg-gold-500 py-3.5 font-display text-sm tracking-[0.14em] text-brand-950 transition hover:bg-gold-400"
+          className="w-full bg-gold-500 py-3.5 font-ui text-sm tracking-[0.14em] text-brand-950 transition hover:bg-gold-400"
         >
           {t("form.submit")}
         </button>

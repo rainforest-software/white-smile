@@ -52,7 +52,7 @@ export default async function PricingPage({
               }`}
             >
               {popular && (
-                <span className="mb-4 inline-flex w-fit bg-gold-500 px-3 py-1 font-display text-xs tracking-[0.14em] text-brand-950">
+                <span className="mb-4 inline-flex w-fit bg-gold-500 px-3 py-1 font-ui text-xs tracking-[0.14em] text-brand-950">
                   {t("popular")}
                 </span>
               )}
@@ -78,7 +78,7 @@ export default async function PricingPage({
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`mt-8 block py-3 text-center font-display text-sm tracking-[0.14em] transition ${
+                className={`mt-8 block py-3 text-center font-ui text-sm tracking-[0.14em] transition ${
                   popular
                     ? "bg-gold-500 text-brand-950 hover:bg-gold-400"
                     : "border border-brand-900 text-brand-900 hover:bg-brand-900 hover:text-cream"

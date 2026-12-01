@@ -17,7 +17,7 @@ export function InstagramSection() {
           href={BUSINESS.social.instagram}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-8 inline-flex font-display text-sm tracking-[0.16em] text-brand-900 underline decoration-gold-500 underline-offset-8 transition hover:text-gold-700"
+          className="mt-8 inline-flex font-ui text-sm tracking-[0.16em] text-brand-900 underline decoration-gold-500 underline-offset-8 transition hover:text-gold-700"
         >
           {visual("instagramCta")}
         </a>

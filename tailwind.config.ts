@@ -37,7 +37,7 @@ const config: Config = {
         },
       },
       fontFamily: {
-        display: ["var(--font-barlow)", "var(--font-heebo)", "sans-serif"],
+        display: ["var(--font-cormorant)", "var(--font-frank)", "serif"],
       },
     },
   },

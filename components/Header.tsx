@@ -27,7 +27,7 @@ export function Header() {
           <span className="flex h-9 w-9 items-center justify-center bg-gold-500 font-display text-lg text-brand-950">
             W
           </span>
-          <span className="font-display text-lg tracking-[0.16em] text-cream">
+          <span className="font-display text-2xl tracking-wide text-cream">
             White Smile
           </span>
         </Link>
@@ -48,7 +48,7 @@ export function Header() {
           <LanguageSwitcher />
           <a
             href={getTelUrl()}
-            className="font-display text-sm tracking-[0.14em] text-cream transition hover:text-gold-300"
+            className="font-ui text-sm tracking-[0.14em] text-cream transition hover:text-gold-300"
           >
             {t("call")}
           </a>
@@ -56,7 +56,7 @@ export function Header() {
             href={whatsappHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-gold-500 px-4 py-2 font-display text-sm tracking-[0.14em] text-brand-950 transition hover:bg-gold-400"
+            className="bg-gold-500 px-4 py-2 font-ui text-sm tracking-[0.14em] text-brand-950 transition hover:bg-gold-400"
           >
             {t("whatsapp")}
           </a>
@@ -100,13 +100,13 @@ export function Header() {
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 bg-gold-500 py-2.5 text-center font-display text-sm tracking-wider text-brand-950"
+                className="flex-1 bg-gold-500 py-2.5 text-center font-ui text-sm tracking-wider text-brand-950"
               >
                 {t("whatsapp")}
               </a>
               <a
                 href={getTelUrl()}
-                className="flex-1 border border-cream/40 py-2.5 text-center font-display text-sm tracking-wider text-cream"
+                className="flex-1 border border-cream/40 py-2.5 text-center font-ui text-sm tracking-wider text-cream"
               >
                 {t("call")}
               </a>
