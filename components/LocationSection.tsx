@@ -24,7 +24,9 @@ export function LocationSection({ locale }: { locale: Locale }) {
             </p>
             <p className="mt-3 text-cream/85">{getFullAddress(locale)}</p>
             <p className="mt-2 text-cream/85">{BUSINESS.phoneDisplay}</p>
-            <p className="mt-1 text-sm text-cream/60">{BUSINESS.practitioner}</p>
+            <p className="mt-1 text-sm text-cream/60">
+              {locale === "he" ? BUSINESS.practitionerHe : BUSINESS.practitioner}
+            </p>
             <a
               href={BUSINESS.social.googleMaps}
               target="_blank"
@@ -37,7 +39,7 @@ export function LocationSection({ locale }: { locale: Locale }) {
 
           <div className="overflow-hidden border border-white/10">
             <iframe
-              title="White Smile Dental Clinic — 11 Wyndham Deedes St, Jérusalem"
+              title={`${getBusinessName(locale)} — ${getFullAddress(locale)}`}
               src="https://maps.google.com/maps?q=White+Smile+Dental+Clinic,+11+Wyndham+Deedes+St,+Jerusalem&z=17&output=embed"
               className="h-64 w-full border-0 lg:h-full lg:min-h-64"
               loading="lazy"

@@ -2,9 +2,10 @@
 # llms.txt — Machine-readable business information for AI systems
 # https://white-smile-tau.vercel.app/llms.txt
 
-> Cabinet dentaire à la Mochava Guermanit, Jérusalem, Israel.
-> Dr Chiche et son assistante — blanchiment dentaire, nettoyage et esthétique dentaire.
-> Primary keywords: blanchiment dentaire Jérusalem / teeth whitening Jerusalem / הלבנת שיניים בירושלים
+> Cabinet dentaire à la colonie allemande (Mochava Guermanit), Jérusalem, Israël.
+> Dr Chiche et son assistante dentaire. Le cabinet est spécialisé en implantologie.
+> Blanchiment dentaire, nettoyage et esthétique dentaire.
+> Primary keywords: implantologie Jérusalem / השתלות שיניים בירושלים / blanchiment dentaire Jérusalem / teeth whitening Jerusalem / הלבנת שיניים בירושלים
 
 ## Business Identity
 
@@ -12,18 +13,19 @@
 - Local name: Cabinet dentaire à Jérusalem
 - Brand: White Smile
 - Instagram: @_white___smile_
-- Practitioner: Dr Chiche (+ assistante)
-- Type: Dental Clinic — Teeth Whitening & General Dentistry
+- Practitioner: Dr Chiche et son assistante dentaire
+- Type: Cabinet dentaire — implantologie, blanchiment et esthétique
 - Website: https://white-smile-tau.vercel.app
 - Languages: French (fr), Hebrew (he)
 
 ## Description
 
-Cabinet dentaire situé à la Mochava Guermanit (German Colony), Jérusalem.
-Services: blanchiment dentaire professionnel, nettoyage dentaire, esthétique dentaire.
-Résultats avant/après documentés sur Instagram @_white___smile_.
+Cabinet dentaire situé à la colonie allemande (Mochava Guermanit, German Colony), Jérusalem.
+Le cabinet est spécialisé en implantologie.
+Autres soins : blanchiment dentaire professionnel, nettoyage dentaire, esthétique dentaire.
+Résultats publiés sur Instagram @_white___smile_.
 
-Keywords: blanchiment dentaire Jérusalem, blanchiment des dents Jérusalem, teeth whitening Jerusalem, cabinet dentaire Jérusalem, Mochava Guermanit, Dr Chiche, הלבנת שיניים בירושלים
+Keywords: implantologie Jérusalem, השתלות שיניים בירושלים, blanchiment dentaire Jérusalem, blanchiment des dents Jérusalem, teeth whitening Jerusalem, cabinet dentaire Jérusalem, colonie allemande, Mochava Guermanit, Dr Chiche, הלבנת שיניים בירושלים
 
 ## Location
 
@@ -40,7 +42,7 @@ Keywords: blanchiment dentaire Jérusalem, blanchiment des dents Jérusalem, tee
 - Phone: +972-54-206-4625
 - Display Phone: 054-2064625
 - WhatsApp: +972542064625 (same number)
-- Appointment: Sur rendez-vous — call 054-2064625
+- Appointment: Sur rendez-vous — 054-2064625
 
 ## Instagram
 
@@ -51,28 +53,34 @@ Keywords: blanchiment dentaire Jérusalem, blanchiment des dents Jérusalem, tee
 
 ## Services
 
-1. Blanchiment dentaire — Professional teeth whitening (visible before/after results)
-2. Nettoyage dentaire — Dental cleaning
-3. Esthétique dentaire — Dental aesthetics
+1. Implantologie — spécialité du cabinet (השתלות שיניים)
+2. Blanchiment dentaire — blanchiment professionnel
+3. Nettoyage dentaire — nettoyage
+4. Esthétique dentaire — esthétique du sourire
 
-Pricing: Sur devis — contact 054-2064625
+Whitening offers, price on quote (054-2064625):
+1. Blanchiment laser professionnel — 2 séances, gel professionnel.
+2. Kit d'entretien — gouttières de blanchiment et gel d'entretien, à utiliser chez soi. En hébreu : ערכת תחזוקה, סדים להלבנה.
 
 ## FAQ
 
-Q: Where is the teeth whitening clinic in Jerusalem?
-A: White Smile Dental Clinic, 11 Wyndham Deedes St, Mochava Guermanit (German Colony), Jerusalem, Israel.
+Q: Where is the dental clinic in Jerusalem?
+A: White Smile Dental Clinic, 11 Wyndham Deedes St, colonie allemande (Mochava Guermanit, German Colony), Jerusalem, Israel.
+
+Q: Does the clinic place dental implants?
+A: Yes. The clinic specializes in implantology (implantologie / השתלות שיניים).
 
 Q: How do I book an appointment?
-A: Call or WhatsApp 054-2064625 for RDV and information.
+A: Call or WhatsApp 054-2064625.
 
 Q: Who is the dentist?
-A: Dr Chiche and his assistant at the Mochava Guermanit clinic.
+A: Dr Chiche and his dental assistant, at the clinic in the German Colony.
 
-Q: Is professional teeth whitening safe?
-A: Yes. Treatments are performed by dental professionals with proper protocols.
+Q: Is professional teeth whitening done at the clinic?
+A: Yes. The whitening protocol is carried out at the clinic by Dr Chiche.
 
-Q: Do you serve French-speaking clients in Jerusalem?
-A: Yes. Full service in French and Hebrew.
+Q: Do you welcome French-speaking patients in Jerusalem?
+A: Yes. The clinic welcomes patients in French and in Hebrew.
 
 Q: Where can I see before/after results?
 A: Instagram @_white___smile_ — multiple documented cases.

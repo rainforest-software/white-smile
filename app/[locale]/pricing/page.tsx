@@ -16,10 +16,9 @@ export const generateMetadata = async ({
 
 export { getStaticParams as generateStaticParams };
 
-const packages = [
-  { key: "basic" as const, features: 4, popular: false },
-  { key: "premium" as const, features: 4, popular: true },
-  { key: "ultra" as const, features: 4, popular: false },
+const offers = [
+  { key: "laser" as const, features: 3 },
+  { key: "maintenance" as const, features: 3 },
 ];
 
 export default async function PricingPage({
@@ -43,20 +42,13 @@ export default async function PricingPage({
       />
       <div className="mx-auto max-w-6xl px-4 py-16 md:py-20">
         <p className="text-start text-sm text-gold-700">{t("consultation")}</p>
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
-          {packages.map(({ key, features, popular }) => (
+        <div className="mx-auto mt-10 grid max-w-4xl gap-6 md:grid-cols-2">
+          {offers.map(({ key, features }) => (
             <article
               key={key}
-              className={`relative flex flex-col border bg-white p-8 ${
-                popular ? "border-gold-500" : "border-brand-900/15"
-              }`}
+              className="flex flex-col border border-gold-500 bg-white p-8"
             >
-              {popular && (
-                <span className="mb-4 inline-flex w-fit bg-gold-500 px-3 py-1 font-ui text-xs tracking-[0.14em] text-brand-950">
-                  {t("popular")}
-                </span>
-              )}
-              <h2 className="font-display text-3xl text-brand-900">
+              <h2 className="font-display text-4xl text-brand-900">
                 {t(`packages.${key}.name`)}
               </h2>
               <p className="mt-3 font-display text-2xl text-gold-700">
@@ -78,11 +70,7 @@ export default async function PricingPage({
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`mt-8 block py-3 text-center font-ui text-sm tracking-[0.14em] transition ${
-                  popular
-                    ? "bg-gold-500 text-brand-950 hover:bg-gold-400"
-                    : "border border-brand-900 text-brand-900 hover:bg-brand-900 hover:text-cream"
-                }`}
+                className="mt-8 block bg-gold-500 py-3 text-center font-ui text-sm tracking-[0.14em] text-brand-950 transition hover:bg-gold-400"
               >
                 {t("bookPackage")}
               </a>

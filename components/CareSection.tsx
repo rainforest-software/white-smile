@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 
 const cares = [
+  { id: "implant", src: "/photos/clinic.jpg" },
   { id: "whitening", src: "/photos/whitening.jpg" },
   { id: "cleaning", src: "/photos/cleaning.jpg" },
   { id: "aesthetic", src: "/photos/aesthetic.jpg" },
@@ -22,7 +23,7 @@ export function CareSection() {
           </h2>
           <p className="mt-4 text-cream/70">{t("servicesLead")}</p>
         </div>
-        <div className="mt-10 grid gap-4 md:grid-cols-3">
+        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {cares.map((care) => (
             <Link
               key={care.id}
@@ -33,7 +34,7 @@ export function CareSection() {
                 src={care.src}
                 alt={t(`alt.${care.id}`)}
                 fill
-                sizes="(min-width: 768px) 33vw, 100vw"
+                sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
                 className="object-cover motion-safe:transition motion-safe:duration-500 motion-safe:group-hover:scale-[1.03]"
               />
               <span className="absolute inset-0 bg-gradient-to-t from-brand-950/80 via-brand-950/10 to-transparent" />

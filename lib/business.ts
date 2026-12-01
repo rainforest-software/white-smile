@@ -5,10 +5,11 @@ export const BUSINESS = {
   nameBrand: "White Smile",
   instagramHandle: "_white___smile_",
   practitioner: "Dr Chiche",
+  practitionerHe: "ד\"ר Chiche",
   description:
-    "Cabinet dentaire à la Mochava Guermanit, Jérusalem. Blanchiment dentaire, nettoyage et esthétique dentaire par le Dr Chiche et son assistante. RDV : 054-2064625.",
+    "Cabinet dentaire à la colonie allemande, Jérusalem. Le Dr Chiche et son assistante dentaire. Spécialisé en implantologie, blanchiment, nettoyage et esthétique dentaire. Rendez-vous : 054-2064625.",
   descriptionHe:
-    "מרפאת שיניים במושבה הגרמנית, ירושלים. הלבנת שיניים, ניקוי ואסתטיקה דנטלית על ידי ד\"ר Chiche והעוזרת שלו. תור: 054-2064625.",
+    "מרפאת שיניים במושבה הגרמנית, ירושלים. ד\"ר Chiche והסייעת. התמחות בהשתלות שיניים, הלבנה, ניקוי ואסתטיקה דנטלית. לתור: 054-2064625.",
   url: "https://white-smile-tau.vercel.app",
   phone: "+972-54-206-4625",
   phoneDisplay: "054-2064625",
@@ -34,6 +35,7 @@ export const BUSINESS = {
   },
   priceRange: "₪₪",
   services: [
+    { id: "implant", nameFr: "Implantologie", nameHe: "השתלות שיניים" },
     { id: "whitening", nameFr: "Blanchiment dentaire", nameHe: "הלבנת שיניים" },
     { id: "cleaning", nameFr: "Nettoyage dentaire", nameHe: "ניקוי שיניים" },
     { id: "aesthetic", nameFr: "Esthétique dentaire", nameHe: "אסתטיקה דנטלית" },

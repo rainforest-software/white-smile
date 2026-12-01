@@ -10,7 +10,7 @@
     "Blanchiment dentaire Jérusalem",
     "Dr Chiche"
   ],
-  "description": "Cabinet dentaire à la Mochava Guermanit, Jérusalem. Blanchiment dentaire, nettoyage et esthétique dentaire par le Dr Chiche et son assistante. RDV : 054-2064625.",
+  "description": "Cabinet dentaire à la colonie allemande, Jérusalem. Le Dr Chiche et son assistante dentaire. Spécialisé en implantologie, blanchiment, nettoyage et esthétique dentaire. Rendez-vous : 054-2064625.",
   "url": "https://white-smile-tau.vercel.app",
   "telephone": "+972-54-206-4625",
   "priceRange": "₪₪",
@@ -33,8 +33,12 @@
   },
   "services": [
     {
+      "name": "Implantologie",
+      "description": "Cabinet spécialisé en implantologie à la colonie allemande, Jérusalem"
+    },
+    {
       "name": "Blanchiment dentaire",
-      "description": "Professional teeth whitening at Mochava Guermanit, Jerusalem"
+      "description": "Blanchiment dentaire professionnel à la colonie allemande, Jérusalem"
     },
     {
       "name": "Nettoyage dentaire",
@@ -50,8 +54,11 @@
     "blanchiment dentaire",
     "blanchiment des dents",
     "הלבנת שיניים",
+    "implantology",
+    "implantologie",
+    "השתלות שיניים",
     "dental cleaning",
-    "netoyage dentaire",
+    "nettoyage dentaire",
     "dental aesthetics",
     "Mochava Guermanit",
     "German Colony Jerusalem"

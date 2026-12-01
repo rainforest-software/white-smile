@@ -38,6 +38,15 @@ export default async function ServicesPage({
       <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
         <section>
           <h2 className="text-start font-display text-4xl text-brand-900 md:text-5xl">
+            {t("implantology.title")}
+          </h2>
+          <p className="mt-4 text-start leading-relaxed text-stone-600">
+            {t("implantology.text")}
+          </p>
+        </section>
+
+        <section className="mt-14 border-t border-brand-900/10 pt-10">
+          <h2 className="text-start font-display text-4xl text-brand-900 md:text-5xl">
             {t("process.title")}
           </h2>
           <ol className="mt-8 list-decimal space-y-4 ps-6 text-brand-900 marker:font-display marker:text-gold-600">

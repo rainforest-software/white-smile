@@ -49,7 +49,7 @@ export function Footer({ locale }: { locale: Locale }) {
 
         <div className="text-start">
           <p className="text-[11px] font-semibold uppercase tracking-widest text-cream">
-            {tNav("home")}
+            {t("nav")}
           </p>
           <ul className="mt-4 space-y-3 text-sm">
             <li><Link href="/" className="text-stone-300 transition hover:text-cream">{tNav("home")}</Link></li>

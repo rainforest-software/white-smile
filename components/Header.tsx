@@ -32,7 +32,7 @@ export function Header() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Main">
+        <nav className="hidden items-center gap-7 md:flex" aria-label={t("ariaMain")}>
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -67,7 +67,7 @@ export function Header() {
           className="p-2 text-cream md:hidden"
           onClick={() => setOpen(!open)}
           aria-expanded={open}
-          aria-label="Menu"
+          aria-label={open ? t("close") : t("menu")}
         >
           <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             {open ? (
@@ -80,7 +80,7 @@ export function Header() {
       </div>
 
       {open && (
-        <nav className="border-t border-white/10 bg-brand-950 px-4 py-5 md:hidden" aria-label="Mobile">
+        <nav className="border-t border-white/10 bg-brand-950 px-4 py-5 md:hidden" aria-label={t("ariaMobile")}>
           <div className="flex flex-col gap-4 pb-24">
             {navLinks.map((link) => (
               <Link

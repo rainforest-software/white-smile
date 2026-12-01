@@ -10,8 +10,7 @@ export function TrustSection() {
     <section className="bg-cream-dark py-16 md:py-20">
       <div className="mx-auto max-w-6xl px-4">
         <div className="text-center">
-          <span className="text-[11px] font-semibold uppercase tracking-[0.25em] text-gold-600">Garanties</span>
-          <h2 className="mt-3 font-display text-3xl font-bold text-brand-900 md:text-4xl">
+          <h2 className="font-display text-3xl font-bold text-brand-900 md:text-4xl">
             {t("title")}
           </h2>
         </div>

@@ -50,8 +50,8 @@ export function JsonLd({ locale }: { locale: Locale }) {
           name: locale === "he" ? service.nameHe : service.nameFr,
           description:
             locale === "he"
-              ? "מרפאת שיניים במושבה הגרמנית, ירושלים"
-              : "Cabinet dentaire à la Mochava Guermanit, Jérusalem",
+              ? "מרפאת שיניים במושבה הגרמנית, ירושלים. התמחות בהשתלות שיניים."
+              : "Cabinet dentaire à la colonie allemande, Jérusalem. Spécialisé en implantologie.",
           areaServed: {
             "@type": "City",
             name: "Jerusalem",
@@ -69,12 +69,15 @@ export function JsonLd({ locale }: { locale: Locale }) {
       name: "Jerusalem",
     },
     knowsAbout: [
+      "implantology",
+      "implantologie",
+      "השתלות שיניים",
       "teeth whitening",
       "blanchiment dentaire",
       "blanchiment des dents",
       "הלבנת שיניים",
       "dental cleaning",
-      "netoyage dentaire",
+      "nettoyage dentaire",
       "dental aesthetics",
       "Mochava Guermanit",
       "German Colony Jerusalem",
