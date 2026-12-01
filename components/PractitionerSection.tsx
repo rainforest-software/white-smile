@@ -5,6 +5,7 @@ import { useTranslations } from "next-intl";
 
 export function PractitionerSection() {
   const about = useTranslations("aboutPage");
+  const faq = useTranslations("faq");
   const visual = useTranslations("visual");
 
   return (
@@ -26,9 +27,12 @@ export function PractitionerSection() {
         </figure>
         <div className="text-start">
           <h2 className="font-display text-5xl leading-none text-cream md:text-6xl">
-            {visual("practitionerName")}
+            {faq("items.3.q")}
           </h2>
-          <p className="mt-6 text-base leading-relaxed text-cream/75">{about("who.text")}</p>
+          <p className="mt-6 text-base leading-relaxed text-cream/85">{faq("items.3.a")}</p>
+          <p className="mt-4 text-base leading-relaxed text-cream/75">
+            {about("who.lead")} {about("who.rest")}
+          </p>
         </div>
       </div>
     </section>

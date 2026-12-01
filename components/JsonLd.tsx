@@ -48,10 +48,7 @@ export function JsonLd({ locale }: { locale: Locale }) {
         itemOffered: {
           "@type": "Service",
           name: locale === "he" ? service.nameHe : service.nameFr,
-          description:
-            locale === "he"
-              ? "מרפאת שיניים במושבה הגרמנית, ירושלים. התמחות בהשתלות שיניים."
-              : "Cabinet dentaire à la colonie allemande, Jérusalem. Spécialisé en implantologie.",
+          description: locale === "he" ? service.descriptionHe : service.descriptionFr,
           areaServed: {
             "@type": "City",
             name: "Jerusalem",

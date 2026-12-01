@@ -26,8 +26,8 @@ export const BUSINESS = {
     countryName: "Israel",
   },
   geo: {
-    latitude: 31.7683,
-    longitude: 35.2198,
+    latitude: 31.7636697,
+    longitude: 35.2213271,
   },
   appointmentNote: {
     fr: "Sur rendez-vous — 054-2064625",
@@ -35,10 +35,38 @@ export const BUSINESS = {
   },
   priceRange: "₪₪",
   services: [
-    { id: "implant", nameFr: "Implantologie", nameHe: "השתלות שיניים" },
-    { id: "whitening", nameFr: "Blanchiment dentaire", nameHe: "הלבנת שיניים" },
-    { id: "cleaning", nameFr: "Nettoyage dentaire", nameHe: "ניקוי שיניים" },
-    { id: "aesthetic", nameFr: "Esthétique dentaire", nameHe: "אסתטיקה דנטלית" },
+    {
+      id: "implant",
+      nameFr: "Implantologie",
+      nameHe: "השתלות שיניים",
+      descriptionFr:
+        "Le cabinet est spécialisé en implantologie. Le Dr Chiche vous reçoit pour le bilan, la pose des implants et le suivi, dans un cadre prévu pour ce soin.",
+      descriptionHe:
+        "המרפאה מתמחה בהשתלות שיניים. ד\"ר Chiche מקבל לייעוץ, להתקנת שתלים ולמעקב, במסגרת המתאימה לטיפול הזה.",
+    },
+    {
+      id: "whitening",
+      nameFr: "Blanchiment dentaire",
+      nameHe: "הלבנת שיניים",
+      descriptionFr:
+        "Le blanchiment laser professionnel se déroule en deux séances, avec un gel à usage professionnel.",
+      descriptionHe:
+        "הלבנת הלייזר המקצועית נערכת בשתי פגישות, עם ג'ל לשימוש מקצועי.",
+    },
+    {
+      id: "cleaning",
+      nameFr: "Nettoyage dentaire",
+      nameHe: "ניקוי שיניים",
+      descriptionFr: "Nettoyage dentaire, au cabinet.",
+      descriptionHe: "ניקוי שיניים, במרפאה.",
+    },
+    {
+      id: "aesthetic",
+      nameFr: "Esthétique dentaire",
+      nameHe: "אסתטיקה דנטלית",
+      descriptionFr: "Esthétique dentaire, au cabinet.",
+      descriptionHe: "אסתטיקה דנטלית, במרפאה.",
+    },
   ],
   gbpName: "White Smile Dental Clinic",
   googleKgmid: "/g/11p2dq6rpv",

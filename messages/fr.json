@@ -1,23 +1,23 @@
 {
   "metadata": {
     "home": {
-      "title": "Cabinet dentaire à Jérusalem | Implantologie et blanchiment | Dr Chiche",
+      "title": "Cabinet dentaire à Jérusalem | Dr Chiche",
       "description": "Cabinet du Dr Chiche à la colonie allemande, Jérusalem. Spécialisé en implantologie, blanchiment, nettoyage et esthétique dentaire. Rendez-vous : 054-2064625."
     },
     "services": {
-      "title": "Soins dentaires à Jérusalem | Implantologie et esthétique | Dr Chiche",
+      "title": "Implantologie et blanchiment | Jérusalem",
       "description": "Implantologie, blanchiment, nettoyage et esthétique dentaire à la colonie allemande, Jérusalem. Cabinet du Dr Chiche."
     },
     "pricing": {
-      "title": "Tarifs du blanchiment dentaire à Jérusalem | Sur devis | Dr Chiche",
+      "title": "Tarifs du blanchiment | Jérusalem",
       "description": "Blanchiment laser professionnel en deux séances, et kit d'entretien avec gouttières. Tarifs sur devis au 054-2064625."
     },
     "contact": {
-      "title": "Contact | Cabinet dentaire à Jérusalem | 054-2064625",
+      "title": "Contact du cabinet | Jérusalem",
       "description": "Contactez le cabinet du Dr Chiche, à la colonie allemande, Jérusalem. Téléphone, WhatsApp et formulaire. 054-2064625."
     },
     "about": {
-      "title": "Le cabinet | Dr Chiche, colonie allemande, Jérusalem",
+      "title": "Le cabinet du Dr Chiche | Jérusalem",
       "description": "Le Dr Chiche et son assistante dentaire reçoivent à la colonie allemande, à Jérusalem. Implantologie, blanchiment, nettoyage et esthétique."
     }
   },
@@ -112,6 +112,52 @@
     "book": "Prendre rendez-vous",
     "whatsapp": "Écrire sur WhatsApp"
   },
+  "faq": {
+    "title": "Questions",
+    "items": [
+      {
+        "q": "Où se trouve le cabinet à Jérusalem ?",
+        "a": "White Smile Dental Clinic, 11 Wyndham Deedes St, colonie allemande (Mochava Guermanit), Jérusalem."
+      },
+      {
+        "q": "Le cabinet pose-t-il des implants ?",
+        "a": "Oui. Le cabinet est spécialisé en implantologie."
+      },
+      {
+        "q": "Comment prendre rendez-vous ?",
+        "a": "Par téléphone ou par WhatsApp, au 054-2064625."
+      },
+      {
+        "q": "Qui est le praticien ?",
+        "a": "Le Dr Chiche et son assistante dentaire, au cabinet de la colonie allemande."
+      },
+      {
+        "q": "Le blanchiment se fait-il au cabinet ?",
+        "a": "Oui. Le blanchiment est réalisé au cabinet par le Dr Chiche."
+      }
+    ]
+  },
+  "citation": {
+    "homeLead": "Le Dr Chiche reçoit à la colonie allemande, à Jérusalem, pour l'implantologie, le blanchiment, le nettoyage et l'esthétique dentaire.",
+    "servicesLead": "L'implantologie, le blanchiment, le nettoyage et l'esthétique dentaire sont assurés au cabinet, à Jérusalem.",
+    "services": {
+      "implantology": "L'implantologie est-elle proposée au cabinet ?",
+      "whitening": "Comment se déroule le blanchiment au cabinet ?",
+      "cleaning": "Le nettoyage est-il assuré au cabinet ?",
+      "aesthetic": "L'esthétique dentaire est-elle proposée au cabinet ?"
+    },
+    "pricing": {
+      "formulas": "Les deux formules de blanchiment sont-elles sur devis ?",
+      "consultation": "Comment demander un devis ?"
+    },
+    "about": {
+      "who": "Qui reçoit au cabinet ?",
+      "whom": "À qui s'adresse le cabinet ?"
+    },
+    "contact": {
+      "reach": "Comment écrire ou appeler le cabinet ?"
+    }
+  },
   "servicesPage": {
     "title": "Les soins",
     "subtitle": "Cabinet du Dr Chiche, colonie allemande, Jérusalem",
@@ -140,11 +186,19 @@
     "results": {
       "title": "Ce que l'on peut en attendre",
       "text": "Le blanchiment laser se fait en deux séances. D'autres résultats du cabinet sont publiés sur Instagram, @_white___smile_."
+    },
+    "cleaning": {
+      "title": "Nettoyage dentaire",
+      "text": "Le cabinet assure aussi le nettoyage dentaire, à la colonie allemande, à Jérusalem."
+    },
+    "aesthetic": {
+      "title": "Esthétique dentaire",
+      "text": "L'esthétique dentaire fait partie des soins du cabinet, avec l'implantologie et le blanchiment."
     }
   },
   "pricingPage": {
     "title": "Tarifs du blanchiment",
-    "subtitle": "Deux formules, sur devis — 054-2064625",
+    "subtitle": "Deux formules de blanchiment, sur devis — 054-2064625",
     "consultation": "Devis sans engagement, par téléphone ou par WhatsApp",
     "packages": {
       "laser": {
@@ -191,7 +245,8 @@
     "title": "Le cabinet du Dr Chiche, à Jérusalem",
     "who": {
       "title": "Le cabinet",
-      "text": "À la colonie allemande, à Jérusalem, le Dr Chiche et son assistante dentaire reçoivent pour des soins attentifs. Le cabinet est spécialisé en implantologie, et assure aussi le blanchiment, le nettoyage et l'esthétique dentaire."
+      "lead": "À la colonie allemande, à Jérusalem, le Dr Chiche et son assistante dentaire reçoivent pour des soins attentifs.",
+      "rest": "Le cabinet est spécialisé en implantologie, et assure aussi le blanchiment, le nettoyage et l'esthétique dentaire."
     },
     "where": {
       "title": "L'adresse",
@@ -207,7 +262,8 @@
     },
     "authority": {
       "title": "À qui s'adresse le cabinet",
-      "text": "Nous accueillons les habitants de Jérusalem, les visiteurs de passage et les patients francophones. Pour un rendez-vous : 054-2064625. Instagram : @_white___smile_."
+      "lead": "Nous accueillons les habitants de Jérusalem, les visiteurs de passage et les patients francophones.",
+      "rest": "Pour un rendez-vous : 054-2064625. Instagram : @_white___smile_."
     }
   },
   "footer": {
@@ -250,7 +306,7 @@
       "aesthetic": "Esthétique dentaire"
     },
     "pages": {
-      "services": "Soins",
+      "services": "Soins dentaires à Jérusalem",
       "pricing": "Tarifs",
       "about": "Le cabinet",
       "contact": "Contact"

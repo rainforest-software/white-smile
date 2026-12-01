@@ -5,7 +5,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { getWhatsAppUrl } from "@/lib/business";
 
-export function HeroSection() {
+export function HeroSection({ answer }: { answer: string }) {
   const t = useTranslations("visual");
   const tWa = useTranslations("whatsapp");
 
@@ -29,9 +29,10 @@ export function HeroSection() {
         <h1 className="hero-reveal mt-4 max-w-[10.2ch] font-display text-[clamp(2.75rem,5.15vw,5.35rem)] leading-[0.9] text-cream">
           {t("heroTitle")}
         </h1>
-        <p className="mt-6 max-w-md text-base leading-relaxed text-cream/85 md:text-lg">
-          {t("heroSentence")}
+        <p className="mt-6 max-w-xl text-base leading-relaxed text-cream/85 md:text-lg">
+          {answer}
         </p>
+        <p className="mt-4 max-w-xl text-base leading-relaxed text-cream/75">{t("heroSentence")}</p>
         <div className="mt-8 flex flex-col items-start gap-5 sm:flex-row sm:items-center">
           <a
             href={getWhatsAppUrl(tWa("defaultMessage"))}

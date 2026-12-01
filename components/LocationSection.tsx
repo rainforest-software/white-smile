@@ -5,13 +5,17 @@ import { BUSINESS, getBusinessName, getFullAddress, type Locale } from "@/lib/bu
 
 export function LocationSection({ locale }: { locale: Locale }) {
   const t = useTranslations("location");
+  const faq = useTranslations("faq");
 
   return (
     <section className="bg-brand-950 py-16 text-cream md:py-24" id="location">
       <div className="mx-auto max-w-6xl px-4">
         <h2 className="text-start font-display text-5xl leading-none text-cream md:text-6xl">
-          {t("title")}
+          {faq("items.0.q")}
         </h2>
+        <p className="mt-4 max-w-2xl text-start text-base leading-relaxed text-cream/85">
+          {faq("items.0.a")}
+        </p>
         <p className="mt-4 text-start text-cream/70">{t("subtitle")}</p>
         <p className="mt-5 max-w-2xl text-start text-sm leading-relaxed text-cream/60">
           {t("description")}

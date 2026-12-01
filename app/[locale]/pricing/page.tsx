@@ -1,9 +1,10 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CTASection } from "@/components/CTASection";
+import { FaqSection } from "@/components/FaqSection";
 import { PageBanner } from "@/components/PageBanner";
-import { getWhatsAppUrl } from "@/lib/business";
+import { getPageCitation } from "@/lib/citations";
+import { getWhatsAppUrl, type Locale } from "@/lib/business";
 import { generatePageMetadata, getStaticParams } from "@/lib/seo";
-import { type Locale } from "@/lib/business";
 
 export const generateMetadata = async ({
   params,
@@ -31,18 +32,19 @@ export default async function PricingPage({
   const t = await getTranslations("pricingPage");
   const tWa = await getTranslations("whatsapp");
   const visual = await getTranslations("visual");
+  const faq = await getTranslations("faq");
+  const citation = getPageCitation(locale as Locale, "pricing");
 
   return (
     <>
       <PageBanner
         title={visual("pages.pricing")}
-        subtitle={t("subtitle")}
+        subtitle={citation.shortAnswer}
         alt={visual("alt.hero")}
         caption={visual("illustration")}
       />
       <div className="mx-auto max-w-6xl px-4 py-16 md:py-20">
-        <p className="text-start text-sm text-gold-700">{t("consultation")}</p>
-        <div className="mx-auto mt-10 grid max-w-4xl gap-6 md:grid-cols-2">
+        <div className="mx-auto grid max-w-4xl gap-6 md:grid-cols-2">
           {offers.map(({ key, features }) => (
             <article
               key={key}
@@ -78,6 +80,7 @@ export default async function PricingPage({
           ))}
         </div>
       </div>
+      <FaqSection title={faq("title")} items={citation.pairs} />
       <CTASection />
     </>
   );

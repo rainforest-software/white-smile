@@ -1,7 +1,9 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CTASection } from "@/components/CTASection";
+import { FaqSection } from "@/components/FaqSection";
 import { LocationSection } from "@/components/LocationSection";
 import { PageBanner } from "@/components/PageBanner";
+import { getPageCitation, publishedSection } from "@/lib/citations";
 import { generatePageMetadata, getStaticParams } from "@/lib/seo";
 import { type Locale } from "@/lib/business";
 
@@ -27,12 +29,15 @@ export default async function AboutPage({
   setRequestLocale(locale);
   const t = await getTranslations("aboutPage");
   const visual = await getTranslations("visual");
+  const faq = await getTranslations("faq");
+  const localeKey = locale as Locale;
+  const citation = getPageCitation(localeKey, "about");
 
   return (
     <>
       <PageBanner
         title={visual("pages.about")}
-        subtitle={t("title")}
+        subtitle={citation.shortAnswer}
         alt={visual("alt.hero")}
         caption={visual("illustration")}
       />
@@ -43,12 +48,15 @@ export default async function AboutPage({
               {t(`${section}.title`)}
             </h2>
             <p className="mt-4 text-start leading-relaxed text-stone-600">
-              {t(`${section}.text`)}
+              {section === "who" || section === "authority"
+                ? publishedSection(localeKey, section)
+                : t(`${section}.text`)}
             </p>
           </section>
         ))}
       </article>
-      <LocationSection locale={locale as Locale} />
+      <LocationSection locale={localeKey} />
+      <FaqSection title={faq("title")} items={citation.pairs} />
       <CTASection />
     </>
   );

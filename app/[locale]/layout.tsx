@@ -14,30 +14,28 @@ const heebo = Heebo({
   subsets: ["hebrew", "latin"],
   weight: ["300", "400", "500", "600", "700"],
   variable: "--font-heebo",
-  // "block" prevents the flash of fallback font (FOUT) that causes
-  // different rendering on iOS vs Android while the webfont loads
-  display: "block",
+  display: "swap",
 });
 
 const inter = Inter({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
   variable: "--font-inter",
-  display: "block",
+  display: "swap",
 });
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
   weight: ["500", "600", "700"],
   variable: "--font-cormorant",
-  display: "block",
+  display: "swap",
 });
 
 const frankRuhl = Frank_Ruhl_Libre({
   subsets: ["hebrew", "latin"],
   weight: ["400", "500", "700"],
   variable: "--font-frank",
-  display: "block",
+  display: "swap",
 });
 
 export function generateStaticParams() {

@@ -3,15 +3,35 @@ import { getTranslations } from "next-intl/server";
 import { BUSINESS, type Locale } from "@/lib/business";
 import { routing } from "@/i18n/routing";
 
-type PageKey = "home" | "services" | "pricing" | "contact" | "about";
+export type PageKey = "home" | "services" | "pricing" | "contact" | "about";
 
-const PAGE_PATHS: Record<PageKey, string> = {
+export const PAGE_PATHS: Record<PageKey, string> = {
   home: "",
   services: "/services",
   pricing: "/pricing",
   contact: "/contact",
   about: "/about-business",
 };
+
+const MIRROR_PATHS: Record<PageKey, string> = {
+  home: "/index.md",
+  services: "/services.md",
+  pricing: "/pricing.md",
+  contact: "/contact.md",
+  about: "/about-business.md",
+};
+
+/** Absolute URL on BUSINESS.url: `/{locale}/` or `/{locale}{path}/`, one trailing slash. */
+export function absoluteLocaleUrl(locale: string, path = ""): string {
+  const trimmed = path.replace(/\/+$/, "");
+  const suffix = trimmed === "" ? "" : trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
+  return `${BUSINESS.url}/${locale}${suffix}/`;
+}
+
+/** Plain-text mirror of a public page, with the trailing slash Next already applies. */
+export function absoluteMirrorUrl(locale: string, page: PageKey): string {
+  return absoluteLocaleUrl(locale, MIRROR_PATHS[page]);
+}
 
 export async function generatePageMetadata(
   locale: Locale,
@@ -21,13 +41,13 @@ export async function generatePageMetadata(
   const title = t(`${page}.title`);
   const description = t(`${page}.description`);
   const path = PAGE_PATHS[page];
-  const url = `${BUSINESS.url}/${locale}${path}`;
+  const url = absoluteLocaleUrl(locale, path);
 
   const languages: Record<string, string> = {};
   for (const loc of routing.locales) {
-    languages[loc] = `${BUSINESS.url}/${loc}${path}`;
+    languages[loc] = absoluteLocaleUrl(loc, path);
   }
-  languages["x-default"] = `${BUSINESS.url}/${routing.defaultLocale}${path}`;
+  languages["x-default"] = absoluteLocaleUrl(routing.defaultLocale, path);
 
   return {
     title,
@@ -36,6 +56,9 @@ export async function generatePageMetadata(
     alternates: {
       canonical: url,
       languages,
+      types: {
+        "text/plain": absoluteMirrorUrl(locale, page),
+      },
     },
     openGraph: {
       title,
@@ -44,20 +67,11 @@ export async function generatePageMetadata(
       siteName: BUSINESS.name,
       locale: locale === "fr" ? "fr_FR" : "he_IL",
       type: "website",
-      images: [
-        {
-          url: "/photos/hero.jpg",
-          width: 1200,
-          height: 630,
-          alt: locale === "he" ? "חיוך באור רך" : "Sourire en lumière douce",
-        },
-      ],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: ["/photos/hero.jpg"],
     },
     robots: {
       index: true,
@@ -70,20 +84,6 @@ export async function generatePageMetadata(
         "max-snippet": -1,
       },
     },
-    keywords: [
-      "implantologie Jérusalem",
-      "השתלות שיניים בירושלים",
-      "blanchiment dentaire Jérusalem",
-      "blanchiment des dents Jérusalem",
-      "teeth whitening Jerusalem",
-      "הלבנת שיניים בירושלים",
-      "cabinet dentaire Jérusalem",
-      "colonie allemande Jérusalem",
-      "Mochava Guermanit",
-      "Dr Chiche",
-      "White Smile",
-      "_white___smile_",
-    ],
   };
 }
 
