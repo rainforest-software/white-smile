@@ -223,5 +223,39 @@
   "whatsapp": {
     "defaultMessage": "שלום, אני מעוניין/ת בתור במרפאת השיניים (הלבנה) בירושלים. תודה.",
     "stickyLabel": "WhatsApp"
+  },
+  "visual": {
+    "eyebrow": "המושבה הגרמנית, ירושלים",
+    "heroTitle": "הלבנה בירושלים",
+    "heroSentence": "ד\"ר Chiche מקבל במושבה הגרמנית להלבנה, לניקוי או לטיפול אסתטי.",
+    "ctaWhatsapp": "קביעת תור",
+    "ctaAbout": "המרפאה",
+    "illustration": "תמונת אילוסטרציה",
+    "servicesTitle": "הטיפולים",
+    "servicesLead": "שלושה טיפולים, במרפאה.",
+    "benefitsTitle": "למה לבחור בנו",
+    "practitionerName": "Dr Chiche",
+    "reviewsTitle": "תגובות מטופלים",
+    "instagramTitle": "לראות את עבודת המרפאה",
+    "instagramLead": "אפשר לעקוב אחרי עבודת המרפאה באינסטגרם.",
+    "instagramCta": "פתיחת אינסטגרם",
+    "alt": {
+      "hero": "חיוך בסטודיו, שיער כהה, רקע בהיר",
+      "clinic": "פנים מוארים של מרפאת שיניים",
+      "whitening": "תקריב של חיוך עם שיניים בהירות",
+      "cleaning": "חיוך בכיסא של מרפאה מוארת",
+      "aesthetic": "חיוך חזיתי בחולצה לבנה"
+    },
+    "care": {
+      "whitening": "הלבנת שיניים",
+      "cleaning": "ניקוי שיניים",
+      "aesthetic": "אסתטיקה דנטלית"
+    },
+    "pages": {
+      "services": "שירותים",
+      "pricing": "מחירים",
+      "about": "המרפאה",
+      "contact": "צור קשר"
+    }
   }
 }

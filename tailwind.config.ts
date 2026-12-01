@@ -32,12 +32,12 @@ const config: Config = {
           700: "#7c5e10",
         },
         cream: {
-          DEFAULT: "#FDFCF8",
-          dark: "#F0EBE1",
+          DEFAULT: "#F7F4EE",
+          dark: "#EFE8DC",
         },
       },
       fontFamily: {
-        display: ["var(--font-playfair)", "var(--font-heebo)", "Georgia", "serif"],
+        display: ["var(--font-barlow)", "var(--font-heebo)", "sans-serif"],
       },
     },
   },

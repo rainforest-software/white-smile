@@ -223,5 +223,39 @@
   "whatsapp": {
     "defaultMessage": "Bonjour, je souhaite un rendez-vous au cabinet dentaire (blanchiment) à Jérusalem. Merci.",
     "stickyLabel": "WhatsApp"
+  },
+  "visual": {
+    "eyebrow": "Mochava Guermanit, Jérusalem",
+    "heroTitle": "Blanchiment à Jérusalem",
+    "heroSentence": "Le Dr Chiche vous reçoit à la Mochava Guermanit pour un blanchiment, un nettoyage ou un soin esthétique.",
+    "ctaWhatsapp": "Prendre rendez-vous",
+    "ctaAbout": "Le cabinet",
+    "illustration": "Image d'illustration",
+    "servicesTitle": "Les soins",
+    "servicesLead": "Trois soins, au cabinet.",
+    "benefitsTitle": "Pourquoi nous choisir",
+    "practitionerName": "Dr Chiche",
+    "reviewsTitle": "Commentaires de patients",
+    "instagramTitle": "Voir le travail du cabinet",
+    "instagramLead": "Le travail du cabinet se suit sur Instagram.",
+    "instagramCta": "Ouvrir Instagram",
+    "alt": {
+      "hero": "Sourire en studio, cheveux sombres, fond clair",
+      "clinic": "Intérieur lumineux d'un cabinet dentaire",
+      "whitening": "Gros plan d'un sourire aux dents claires",
+      "cleaning": "Sourire dans le fauteuil d'un cabinet lumineux",
+      "aesthetic": "Sourire de face en haut blanc"
+    },
+    "care": {
+      "whitening": "Blanchiment dentaire",
+      "cleaning": "Nettoyage dentaire",
+      "aesthetic": "Esthétique dentaire"
+    },
+    "pages": {
+      "services": "Services",
+      "pricing": "Tarifs",
+      "about": "Le cabinet",
+      "contact": "Contact"
+    }
   }
 }

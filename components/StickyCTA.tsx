@@ -8,7 +8,7 @@ export function StickyCTA() {
   const tWa = useTranslations("whatsapp");
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-50 flex gap-0 border-t border-stone-200 bg-white shadow-lg md:hidden">
+    <div className="fixed bottom-0 left-0 right-0 z-50 flex md:hidden">
       <a
         href={getWhatsAppUrl(tWa("defaultMessage"))}
         target="_blank"

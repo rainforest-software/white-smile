@@ -17,17 +17,11 @@ export function Footer({ locale }: { locale: Locale }) {
   return (
     <footer className="bg-brand-950 text-stone-400">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 md:grid-cols-3">
-        {/* Brand column */}
-        <div>
-          <div className="flex items-center gap-2.5">
-            <span className="flex h-8 w-8 items-center justify-center bg-white/10 font-display text-sm font-bold text-gold-400">
-              W
-            </span>
-            <p className="text-[11px] font-semibold uppercase tracking-widest text-white">
-              {getBusinessName(locale)}
-            </p>
-          </div>
-          <p className="mt-4 text-sm leading-relaxed text-stone-500">{t("tagline")}</p>
+        <div className="text-start">
+          <p className="font-display text-2xl tracking-[0.14em] text-cream">
+            {getBusinessName(locale)}
+          </p>
+          <p className="mt-4 text-sm leading-relaxed text-stone-400">{t("tagline")}</p>
           <a
             href={BUSINESS.social.instagram}
             target="_blank"
@@ -38,15 +32,14 @@ export function Footer({ locale }: { locale: Locale }) {
           </a>
         </div>
 
-        {/* Contact column */}
-        <div>
-          <p className="text-[11px] font-semibold uppercase tracking-widest text-white">
+        <div className="text-start">
+          <p className="text-[11px] font-semibold uppercase tracking-widest text-cream">
             {tNav("contact")}
           </p>
           <ul className="mt-4 space-y-3 text-sm">
-            <li className="text-stone-400">{getFullAddress(locale)}</li>
+            <li className="text-stone-300">{getFullAddress(locale)}</li>
             <li>
-              <a href={getTelUrl()} className="text-stone-400 transition hover:text-white">
+              <a href={getTelUrl()} className="text-cream transition hover:text-gold-300">
                 {BUSINESS.phoneDisplay}
               </a>
             </li>
@@ -54,20 +47,21 @@ export function Footer({ locale }: { locale: Locale }) {
           </ul>
         </div>
 
-        {/* Navigation column */}
-        <div>
-          <p className="text-[11px] font-semibold uppercase tracking-widest text-white">Navigation</p>
+        <div className="text-start">
+          <p className="text-[11px] font-semibold uppercase tracking-widest text-cream">
+            {tNav("home")}
+          </p>
           <ul className="mt-4 space-y-3 text-sm">
-            <li><Link href="/" className="text-stone-400 transition hover:text-white">{tNav("home")}</Link></li>
-            <li><Link href="/services" className="text-stone-400 transition hover:text-white">{tNav("services")}</Link></li>
-            <li><Link href="/pricing" className="text-stone-400 transition hover:text-white">{tNav("pricing")}</Link></li>
-            <li><Link href="/about-business" className="text-stone-400 transition hover:text-white">{tNav("about")}</Link></li>
-            <li><Link href="/contact" className="text-stone-400 transition hover:text-white">{tNav("contact")}</Link></li>
+            <li><Link href="/" className="text-stone-300 transition hover:text-cream">{tNav("home")}</Link></li>
+            <li><Link href="/services" className="text-stone-300 transition hover:text-cream">{tNav("services")}</Link></li>
+            <li><Link href="/pricing" className="text-stone-300 transition hover:text-cream">{tNav("pricing")}</Link></li>
+            <li><Link href="/about-business" className="text-stone-300 transition hover:text-cream">{tNav("about")}</Link></li>
+            <li><Link href="/contact" className="text-stone-300 transition hover:text-cream">{tNav("contact")}</Link></li>
           </ul>
         </div>
       </div>
 
-      <div className="border-t border-white/5 py-5 text-center text-xs text-stone-600">
+      <div className="border-t border-white/10 py-5 text-center text-xs text-stone-500">
         © {new Date().getFullYear()} {getBusinessName(locale)}. {t("rights")}
       </div>
     </footer>

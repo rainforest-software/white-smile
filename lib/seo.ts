@@ -44,11 +44,20 @@ export async function generatePageMetadata(
       siteName: BUSINESS.name,
       locale: locale === "fr" ? "fr_FR" : "he_IL",
       type: "website",
+      images: [
+        {
+          url: "/photos/hero.jpg",
+          width: 1200,
+          height: 630,
+          alt: "Sourire en lumière chaude",
+        },
+      ],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title,
       description,
+      images: ["/photos/hero.jpg"],
     },
     robots: {
       index: true,

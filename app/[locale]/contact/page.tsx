@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CTASection } from "@/components/CTASection";
 import { ContactForm } from "@/components/ContactForm";
+import { PageBanner } from "@/components/PageBanner";
 import { generatePageMetadata, getStaticParams } from "@/lib/seo";
 import { type Locale } from "@/lib/business";
 
@@ -23,15 +24,18 @@ export default async function ContactPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("contactPage");
+  const visual = await getTranslations("visual");
 
   return (
     <>
+      <PageBanner
+        title={visual("pages.contact")}
+        subtitle={t("subtitle")}
+        alt={visual("alt.hero")}
+        caption={visual("illustration")}
+      />
       <div className="mx-auto max-w-6xl px-4 py-16 md:py-20">
-        <h1 className="text-4xl font-bold text-slate-900">{t("title")}</h1>
-        <p className="mt-4 text-lg text-slate-600">{t("subtitle")}</p>
-        <div className="mt-12">
-          <ContactForm locale={locale as Locale} />
-        </div>
+        <ContactForm locale={locale as Locale} />
       </div>
       <CTASection />
     </>

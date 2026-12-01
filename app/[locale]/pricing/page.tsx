@@ -1,5 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CTASection } from "@/components/CTASection";
+import { PageBanner } from "@/components/PageBanner";
 import { getWhatsAppUrl } from "@/lib/business";
 import { generatePageMetadata, getStaticParams } from "@/lib/seo";
 import { type Locale } from "@/lib/business";
@@ -30,41 +31,43 @@ export default async function PricingPage({
   setRequestLocale(locale);
   const t = await getTranslations("pricingPage");
   const tWa = await getTranslations("whatsapp");
+  const visual = await getTranslations("visual");
 
   return (
     <>
+      <PageBanner
+        title={visual("pages.pricing")}
+        subtitle={t("subtitle")}
+        alt={visual("alt.hero")}
+        caption={visual("illustration")}
+      />
       <div className="mx-auto max-w-6xl px-4 py-16 md:py-20">
-        <div className="text-center">
-          <h1 className="text-4xl font-bold text-slate-900">{t("title")}</h1>
-          <p className="mt-4 text-lg text-slate-600">{t("subtitle")}</p>
-          <p className="mt-2 text-sm font-medium text-brand-600">{t("consultation")}</p>
-        </div>
-
-        <div className="mt-12 grid gap-8 md:grid-cols-3">
+        <p className="text-start text-sm text-gold-700">{t("consultation")}</p>
+        <div className="mt-10 grid gap-6 md:grid-cols-3">
           {packages.map(({ key, features, popular }) => (
             <article
               key={key}
-              className={`relative flex flex-col rounded-2xl border p-8 ${
-                popular
-                  ? "border-brand-600 shadow-lg shadow-brand-600/10"
-                  : "border-slate-200"
+              className={`relative flex flex-col border bg-white p-8 ${
+                popular ? "border-gold-500" : "border-brand-900/15"
               }`}
             >
               {popular && (
-                <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-brand-600 px-4 py-1 text-xs font-semibold text-white">
+                <span className="mb-4 inline-flex w-fit bg-gold-500 px-3 py-1 font-display text-xs tracking-[0.14em] text-brand-950">
                   {t("popular")}
                 </span>
               )}
-              <h2 className="text-xl font-bold text-slate-900">
+              <h2 className="font-display text-3xl text-brand-900">
                 {t(`packages.${key}.name`)}
               </h2>
-              <p className="mt-2 text-3xl font-extrabold text-brand-600">
+              <p className="mt-3 font-display text-2xl text-gold-700">
                 {t(`packages.${key}.price`)}
               </p>
-              <ul className="mt-6 flex-1 space-y-3 text-sm text-slate-600">
+              <ul className="mt-6 flex-1 space-y-3 text-sm text-stone-600">
                 {Array.from({ length: features }, (_, i) => (
                   <li key={i} className="flex gap-2">
-                    <span className="text-brand-600">✓</span>
+                    <span className="text-gold-600" aria-hidden="true">
+                      —
+                    </span>
                     {t(`packages.${key}.features.${i}`)}
                   </li>
                 ))}
@@ -75,10 +78,10 @@ export default async function PricingPage({
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`mt-8 block rounded-full py-3 text-center font-semibold transition ${
+                className={`mt-8 block py-3 text-center font-display text-sm tracking-[0.14em] transition ${
                   popular
-                    ? "bg-brand-600 text-white hover:bg-brand-700"
-                    : "border-2 border-brand-600 text-brand-600 hover:bg-brand-50"
+                    ? "bg-gold-500 text-brand-950 hover:bg-gold-400"
+                    : "border border-brand-900 text-brand-900 hover:bg-brand-900 hover:text-cream"
                 }`}
               >
                 {t("bookPackage")}

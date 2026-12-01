@@ -7,7 +7,7 @@ import { Footer } from "@/components/Footer";
 import { StickyCTA } from "@/components/StickyCTA";
 import { JsonLd } from "@/components/JsonLd";
 import { type Locale } from "@/lib/business";
-import { Heebo, Inter, Playfair_Display } from "next/font/google";
+import { Barlow_Condensed, Heebo, Inter } from "next/font/google";
 import "../globals.css";
 
 const heebo = Heebo({
@@ -26,10 +26,10 @@ const inter = Inter({
   display: "block",
 });
 
-const playfair = Playfair_Display({
+const barlow = Barlow_Condensed({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-playfair",
+  weight: ["400"],
+  variable: "--font-barlow",
   display: "block",
 });
 
@@ -56,7 +56,7 @@ export default async function LocaleLayout({
   const fontClass = locale === "he" ? heebo.className : inter.className;
 
   return (
-    <html lang={locale} dir={locale === "he" ? "rtl" : "ltr"} className={`${heebo.variable} ${inter.variable} ${playfair.variable}`}>
+    <html lang={locale} dir={locale === "he" ? "rtl" : "ltr"} className={`${heebo.variable} ${inter.variable} ${barlow.variable}`}>
       <head>
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="icon" href="/favicon.ico" sizes="32x32" />

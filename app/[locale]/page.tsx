@@ -1,8 +1,10 @@
 import { setRequestLocale } from "next-intl/server";
 import { HeroSection } from "@/components/HeroSection";
+import { CareSection } from "@/components/CareSection";
 import { BenefitsSection } from "@/components/BenefitsSection";
-import { BeforeAfterSection } from "@/components/BeforeAfterSection";
-import { TrustSection } from "@/components/TrustSection";
+import { PractitionerSection } from "@/components/PractitionerSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
+import { InstagramSection } from "@/components/InstagramSection";
 import { LocationSection } from "@/components/LocationSection";
 import { CTASection } from "@/components/CTASection";
 import { generatePageMetadata, getStaticParams } from "@/lib/seo";
@@ -30,10 +32,11 @@ export default async function HomePage({
   return (
     <>
       <HeroSection />
+      <CareSection />
       <BenefitsSection />
-      <CTASection />
-      <BeforeAfterSection />
-      <TrustSection />
+      <PractitionerSection />
+      <ReviewsSection />
+      <InstagramSection />
       <LocationSection locale={locale as Locale} />
       <CTASection />
     </>

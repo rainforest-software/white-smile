@@ -14,7 +14,7 @@ export function LanguageSwitcher() {
   const pathname = usePathname();
 
   return (
-    <div className="flex items-center border border-stone-200 bg-white">
+    <div className="flex items-center border border-white/25">
       {(["fr", "he"] as Locale[]).map((loc) => (
         <Link
           key={loc}
@@ -22,8 +22,8 @@ export function LanguageSwitcher() {
           locale={loc}
           className={`px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider transition-colors ${
             locale === loc
-              ? "bg-brand-900 text-white"
-              : "text-stone-500 hover:text-brand-900"
+              ? "bg-gold-500 text-brand-950"
+              : "text-cream/80 hover:text-cream"
           }`}
           aria-current={locale === loc ? "true" : undefined}
           hrefLang={loc}

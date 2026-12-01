@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 :root {
-  --background: #FDFCF8;
-  --foreground: #1c2030;
+  --background: #f7f4ee;
+  --foreground: #14224e;
 }
 
 html {
@@ -27,10 +27,79 @@ body {
   font-feature-settings: "kern" 1, "liga" 1;
 }
 
-/* Ensure display/serif font inherits smoothing consistently */
+/* French display titles and buttons: Barlow Condensed, one weight.
+   Hebrew falls through to Heebo — a Latin condensed face has no Hebrew glyphs. */
 .font-display {
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+html[lang="he"] .font-display {
+  font-family: var(--font-heebo), sans-serif;
+  font-weight: 300;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+:focus-visible {
+  outline: 2px solid #c09b3a;
+  outline-offset: 3px;
+}
+
+.hero-scrim {
+  background: linear-gradient(
+    to right,
+    rgb(13 23 52 / 0.92) 0%,
+    rgb(13 23 52 / 0.58) 36%,
+    rgb(20 34 78 / 0.08) 68%,
+    rgb(20 34 78 / 0.35) 100%
+  );
+}
+
+[dir="rtl"] .hero-scrim {
+  background: linear-gradient(
+    to left,
+    rgb(13 23 52 / 0.92) 0%,
+    rgb(13 23 52 / 0.58) 36%,
+    rgb(20 34 78 / 0.08) 68%,
+    rgb(20 34 78 / 0.35) 100%
+  );
+}
+
+.hero-photo {
+  object-position: 90% 48%;
+}
+
+[dir="rtl"] .hero-photo {
+  transform: scaleX(-1);
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.hero-reveal {
+  animation: hero-rise 0.8s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .hero-reveal {
+    animation: none;
+  }
 }
 
 @layer utilities {

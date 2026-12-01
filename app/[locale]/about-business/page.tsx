@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { CTASection } from "@/components/CTASection";
 import { LocationSection } from "@/components/LocationSection";
+import { PageBanner } from "@/components/PageBanner";
 import { generatePageMetadata, getStaticParams } from "@/lib/seo";
 import { type Locale } from "@/lib/business";
 
@@ -25,18 +26,23 @@ export default async function AboutPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("aboutPage");
+  const visual = await getTranslations("visual");
 
   return (
     <>
-      <article className="mx-auto max-w-4xl px-4 py-16 md:py-20">
-        <h1 className="text-4xl font-bold text-slate-900">{t("title")}</h1>
-
+      <PageBanner
+        title={visual("pages.about")}
+        subtitle={t("title")}
+        alt={visual("alt.hero")}
+        caption={visual("illustration")}
+      />
+      <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
         {sections.map((section) => (
-          <section key={section} className="mt-12">
-            <h2 className="text-2xl font-semibold text-slate-900">
+          <section key={section} className="mt-12 border-t border-brand-900/10 pt-10 first:mt-0 first:border-t-0 first:pt-0">
+            <h2 className="text-start font-display text-4xl text-brand-900 md:text-5xl">
               {t(`${section}.title`)}
             </h2>
-            <p className="mt-4 leading-relaxed text-slate-600">
+            <p className="mt-4 text-start leading-relaxed text-stone-600">
               {t(`${section}.text`)}
             </p>
           </section>
