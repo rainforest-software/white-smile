@@ -36,7 +36,7 @@ export function BenefitsSection() {
               className="object-cover object-[center_20%]"
             />
           </div>
-          <figcaption className="mt-3 text-start text-xs tracking-wide text-stone-500">
+          <figcaption className="mt-3 text-start text-xs tracking-wide text-stone-600">
             {visual("illustration")}
           </figcaption>
         </figure>

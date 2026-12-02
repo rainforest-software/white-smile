@@ -43,7 +43,7 @@ export function Footer({ locale }: { locale: Locale }) {
                 {BUSINESS.phoneDisplay}
               </a>
             </li>
-            <li className="text-xs text-stone-500">{BUSINESS.appointmentNote[locale]}</li>
+            <li className="text-xs text-stone-400">{BUSINESS.appointmentNote[locale]}</li>
           </ul>
         </div>
 
@@ -61,7 +61,7 @@ export function Footer({ locale }: { locale: Locale }) {
         </div>
       </div>
 
-      <div className="border-t border-white/10 py-5 text-center text-xs text-stone-500">
+      <div className="border-t border-white/10 py-5 text-center text-xs text-stone-400">
         © {new Date().getFullYear()} {getBusinessName(locale)}. {t("rights")}
       </div>
     </footer>
