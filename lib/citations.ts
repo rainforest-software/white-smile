@@ -1,10 +1,11 @@
 import { routing } from "@/i18n/routing";
 import { BUSINESS, type Locale } from "@/lib/business";
 import { absoluteLocaleUrl, absoluteMirrorUrl, PAGE_PATHS, type PageKey } from "@/lib/seo";
+import en from "@/messages/en.json";
 import fr from "@/messages/fr.json";
 import he from "@/messages/he.json";
 
-const catalogs = { fr, he } as const;
+const catalogs = { fr, en, he } as const;
 
 export const CITATION_PAGES = ["home", "services", "pricing", "contact", "about"] as const satisfies readonly PageKey[];
 
@@ -149,8 +150,9 @@ export function formatMirror(citation: PageCitation): string {
 
 export function formatLlmsTxt(): string {
   const serviceLines = BUSINESS.services.flatMap((service) => [
-    `- ${service.nameFr} / ${service.nameHe}`,
+    `- ${service.nameFr} / ${service.nameEn} / ${service.nameHe}`,
     `  fr: ${service.descriptionFr}`,
+    `  en: ${service.descriptionEn}`,
     `  he: ${service.descriptionHe}`,
   ]);
 
@@ -178,7 +180,7 @@ export function formatLlmsTxt(): string {
   return [
     `# ${BUSINESS.gbpName}`,
     `url: ${BUSINESS.url}`,
-    `languages: fr, he`,
+    `languages: ${routing.locales.join(", ")}`,
     `telephone: ${BUSINESS.phone}`,
     `street: ${BUSINESS.address.street}`,
     `locality: ${BUSINESS.address.city}`,

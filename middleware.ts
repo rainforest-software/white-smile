@@ -30,5 +30,5 @@ export default function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/", "/(fr|he)", "/(fr|he)/:path*"],
+  matcher: ["/", "/(fr|he|en)", "/(fr|he|en)/:path*"],
 };

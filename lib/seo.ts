@@ -13,6 +13,12 @@ export const PAGE_PATHS: Record<PageKey, string> = {
   about: "/about-business",
 };
 
+const OPEN_GRAPH_LOCALES: Record<Locale, string> = {
+  fr: "fr_FR",
+  en: "en_US",
+  he: "he_IL",
+};
+
 const MIRROR_PATHS: Record<PageKey, string> = {
   home: "/index.md",
   services: "/services.md",
@@ -65,7 +71,7 @@ export async function generatePageMetadata(
       description,
       url,
       siteName: BUSINESS.name,
-      locale: locale === "fr" ? "fr_FR" : "he_IL",
+      locale: OPEN_GRAPH_LOCALES[locale],
       type: "website",
     },
     twitter: {

@@ -2,10 +2,11 @@
 
 import { useLocale } from "next-intl";
 import { Link, usePathname } from "@/i18n/routing";
-import { type Locale } from "@/lib/business";
+import { LOCALES, type Locale } from "@/lib/business";
 
 const localeLabels: Record<Locale, string> = {
   fr: "FR",
+  en: "EN",
   he: "עב",
 };
 
@@ -15,7 +16,7 @@ export function LanguageSwitcher() {
 
   return (
     <div className="flex items-center border border-white/25">
-      {(["fr", "he"] as Locale[]).map((loc) => (
+      {LOCALES.map((loc) => (
         <Link
           key={loc}
           href={pathname}

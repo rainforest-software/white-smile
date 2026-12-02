@@ -1,8 +1,29 @@
 import { BUSINESS, type Locale } from "@/lib/business";
 
+const CLINIC_COPY: Record<
+  Locale,
+  { description: string; jobTitle: string; catalog: string }
+> = {
+  fr: {
+    description: BUSINESS.description,
+    jobTitle: "Chirurgien-dentiste",
+    catalog: "Services du cabinet dentaire",
+  },
+  en: {
+    description: BUSINESS.descriptionEn,
+    jobTitle: "Dentist",
+    catalog: "Dental clinic services",
+  },
+  he: {
+    description: BUSINESS.descriptionHe,
+    jobTitle: "רופא שיניים",
+    catalog: "שירותי מרפאת שיניים",
+  },
+};
+
 export function JsonLd({ locale }: { locale: Locale }) {
   const name = BUSINESS.gbpName;
-  const description = locale === "he" ? BUSINESS.descriptionHe : BUSINESS.description;
+  const copy = CLINIC_COPY[locale];
 
   const schema = {
     "@context": "https://schema.org",
@@ -12,11 +33,12 @@ export function JsonLd({ locale }: { locale: Locale }) {
     alternateName: [
       BUSINESS.nameBrand,
       BUSINESS.nameFr,
+      BUSINESS.nameEn,
       BUSINESS.nameHe,
       `@${BUSINESS.instagramHandle}`,
       "Blanchiment dentaire Jérusalem",
     ],
-    description,
+    description: copy.description,
     url: BUSINESS.url,
     telephone: BUSINESS.phone,
     priceRange: BUSINESS.priceRange,
@@ -37,18 +59,22 @@ export function JsonLd({ locale }: { locale: Locale }) {
     employee: {
       "@type": "Person",
       name: BUSINESS.practitioner,
-      jobTitle: locale === "he" ? "רופא שיניים" : "Chirurgien-dentiste",
+      jobTitle: copy.jobTitle,
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: locale === "he" ? "שירותי מרפאת שיניים" : "Services du cabinet dentaire",
+      name: copy.catalog,
       itemListElement: BUSINESS.services.map((service, index) => ({
         "@type": "Offer",
         position: index + 1,
         itemOffered: {
           "@type": "Service",
-          name: locale === "he" ? service.nameHe : service.nameFr,
-          description: locale === "he" ? service.descriptionHe : service.descriptionFr,
+          name: { fr: service.nameFr, en: service.nameEn, he: service.nameHe }[locale],
+          description: {
+            fr: service.descriptionFr,
+            en: service.descriptionEn,
+            he: service.descriptionHe,
+          }[locale],
           areaServed: {
             "@type": "City",
             name: "Jerusalem",

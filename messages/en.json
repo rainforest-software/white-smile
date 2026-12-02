@@ -1,0 +1,315 @@
+{
+  "metadata": {
+    "home": {
+      "title": "Dental clinic in Jerusalem | Dr Chiche",
+      "description": "Dr Chiche's clinic in the German Colony, Jerusalem. The clinic specializes in dental implants, teeth whitening, dental cleaning, and cosmetic dentistry. Appointments: 054-2064625."
+    },
+    "services": {
+      "title": "Dental implants and teeth whitening | Jerusalem",
+      "description": "Dental implants, teeth whitening, dental cleaning, and cosmetic dentistry in the German Colony, Jerusalem. Dr Chiche's clinic."
+    },
+    "pricing": {
+      "title": "Teeth whitening prices | Jerusalem",
+      "description": "Professional laser teeth whitening in two sessions, and a maintenance kit with whitening trays. Quote on request at 054-2064625."
+    },
+    "contact": {
+      "title": "Contact the clinic | Jerusalem",
+      "description": "Contact Dr Chiche's clinic in the German Colony, Jerusalem. Phone, WhatsApp, and a form. 054-2064625."
+    },
+    "about": {
+      "title": "Dr Chiche's clinic | Jerusalem",
+      "description": "Dr Chiche and his dental assistant see patients in the German Colony, in Jerusalem. Dental implants, teeth whitening, dental cleaning, and cosmetic dentistry."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Treatments",
+    "pricing": "Prices",
+    "about": "The clinic",
+    "contact": "Contact",
+    "book": "Book an appointment",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "menu": "Menu",
+    "close": "Close",
+    "ariaMain": "Main navigation",
+    "ariaMobile": "Menu"
+  },
+  "hero": {
+    "title": "Dental care in Jerusalem",
+    "subtitle": "In the German Colony, Dr Chiche sees you in a clinic specializing in dental implants. Teeth whitening, dental cleaning, and cosmetic dentistry. Appointments: 054-2064625.",
+    "ctaBook": "Book an appointment",
+    "ctaWhatsApp": "Message on WhatsApp",
+    "trustBadge": "German Colony, Jerusalem"
+  },
+  "benefits": {
+    "title": "Why trust us with your care",
+    "items": [
+      {
+        "title": "Dental implants",
+        "description": "The clinic specializes in dental implants: assessment, implant placement, and follow-up all take place at the clinic."
+      },
+      {
+        "title": "Supervised care",
+        "description": "Each treatment is carried out by Dr Chiche, following a protocol suited to your situation."
+      },
+      {
+        "title": "Comfort",
+        "description": "Comfort during care is taken into account, including gum protection during teeth whitening."
+      },
+      {
+        "title": "German Colony",
+        "description": "The clinic is at 11 Wyndham Deedes St, in the German Colony, in the heart of Jerusalem."
+      }
+    ]
+  },
+  "beforeAfter": {
+    "title": "Before and after",
+    "subtitle": "A few results from the clinic, also published on Instagram @_white___smile_",
+    "before": "Before",
+    "after": "After",
+    "disclaimer": "Each result is specific to the patient. Photographs of patients of the clinic, in Jerusalem."
+  },
+  "trust": {
+    "title": "What you can count on",
+    "items": [
+      "Clinic in the German Colony",
+      "Dr Chiche and his dental assistant",
+      "Specialization in dental implants",
+      "Appointments at 054-2064625"
+    ]
+  },
+  "location": {
+    "title": "The clinic, in Jerusalem",
+    "subtitle": "German Colony (Mochava Guermanit)",
+    "description": "White Smile is at 11 Wyndham Deedes St, in the German Colony, in Jerusalem. Dr Chiche sees patients by appointment.",
+    "directions": "Get directions",
+    "keywords": "dental implants Jerusalem · teeth whitening Jerusalem · German Colony · Dr Chiche"
+  },
+  "reviews": {
+    "title": "Patient reviews",
+    "items": [
+      {
+        "name": "Sarah M.",
+        "text": "The whitening noticeably brightened my smile. I felt confident with Dr Chiche.",
+        "rating": 5
+      },
+      {
+        "name": "David L.",
+        "text": "A well-kept clinic, in the German Colony. The explanations are clear and the follow-up is thorough.",
+        "rating": 5
+      },
+      {
+        "name": "Rachel K.",
+        "text": "I have a smile I am proud of again. The treatment was straightforward.",
+        "rating": 5
+      }
+    ]
+  },
+  "cta": {
+    "title": "Book an appointment",
+    "subtitle": "Dental implants, teeth whitening, and cosmetic care — 054-2064625",
+    "book": "Book an appointment",
+    "whatsapp": "Message on WhatsApp"
+  },
+  "faq": {
+    "title": "Questions",
+    "items": [
+      {
+        "q": "Where is the clinic in Jerusalem?",
+        "a": "White Smile Dental Clinic, 11 Wyndham Deedes St, German Colony (Mochava Guermanit), Jerusalem."
+      },
+      {
+        "q": "Does the clinic place implants?",
+        "a": "Yes. The clinic specializes in dental implants."
+      },
+      {
+        "q": "How do I book an appointment?",
+        "a": "By phone or by WhatsApp, at 054-2064625."
+      },
+      {
+        "q": "Who is the practitioner?",
+        "a": "Dr Chiche and his dental assistant, at the clinic in the German Colony."
+      },
+      {
+        "q": "Is teeth whitening done at the clinic?",
+        "a": "Yes. Teeth whitening is performed at the clinic by Dr Chiche."
+      }
+    ]
+  },
+  "citation": {
+    "homeLead": "Dr Chiche sees patients in the German Colony, in Jerusalem, for dental implants, teeth whitening, dental cleaning, and cosmetic dentistry.",
+    "servicesLead": "Dental implants, teeth whitening, dental cleaning, and cosmetic dentistry are provided at the clinic, in Jerusalem.",
+    "services": {
+      "implantology": "Are dental implants offered at the clinic?",
+      "whitening": "How does teeth whitening proceed at the clinic?",
+      "cleaning": "Is dental cleaning provided at the clinic?",
+      "aesthetic": "Is cosmetic dentistry offered at the clinic?"
+    },
+    "pricing": {
+      "formulas": "Are both whitening options quote on request?",
+      "consultation": "How do I request a quote?"
+    },
+    "about": {
+      "who": "Who sees patients at the clinic?",
+      "whom": "Who is the clinic for?"
+    },
+    "contact": {
+      "reach": "How can I write to or call the clinic?"
+    }
+  },
+  "servicesPage": {
+    "title": "Treatments",
+    "subtitle": "Dr Chiche's clinic, German Colony, Jerusalem",
+    "implantology": {
+      "title": "Dental implants",
+      "text": "The clinic specializes in dental implants. Dr Chiche sees you for the assessment, implant placement, and follow-up, in a setting designed for this care."
+    },
+    "process": {
+      "title": "How a whitening visit proceeds",
+      "steps": [
+        "Book an appointment at 054-2064625",
+        "Shade assessment",
+        "Gum protection and preparation",
+        "Application of the whitening gel",
+        "Advice on keeping the result"
+      ]
+    },
+    "duration": {
+      "title": "Whitening duration",
+      "text": "Professional laser teeth whitening takes place in two sessions, with a gel for professional use."
+    },
+    "safety": {
+      "title": "Safety and comfort",
+      "text": "In the German Colony, Dr Chiche's care follows professional protocols, with respect for the enamel."
+    },
+    "results": {
+      "title": "What you can expect",
+      "text": "Laser whitening is done in two sessions. Other results from the clinic are published on Instagram, @_white___smile_."
+    },
+    "cleaning": {
+      "title": "Dental cleaning",
+      "text": "The clinic also provides dental cleaning, in the German Colony, in Jerusalem."
+    },
+    "aesthetic": {
+      "title": "Cosmetic dentistry",
+      "text": "Cosmetic dentistry is part of the clinic's care, along with dental implants and teeth whitening."
+    }
+  },
+  "pricingPage": {
+    "title": "Whitening prices",
+    "subtitle": "Two whitening options, quote on request — 054-2064625",
+    "consultation": "A no-obligation quote, by phone or by WhatsApp",
+    "packages": {
+      "laser": {
+        "name": "Professional laser teeth whitening",
+        "price": "Quote on request",
+        "features": [
+          "Two sessions",
+          "Gel for professional use",
+          "Performed at the clinic by Dr Chiche"
+        ]
+      },
+      "maintenance": {
+        "name": "Maintenance kit",
+        "price": "Quote on request",
+        "features": [
+          "Whitening trays",
+          "Maintenance gel for professional use",
+          "For use at home"
+        ]
+      }
+    },
+    "popular": "Most requested",
+    "bookPackage": "Request a quote"
+  },
+  "contactPage": {
+    "title": "Write to us",
+    "subtitle": "Dental clinic, German Colony, Jerusalem — 054-2064625",
+    "form": {
+      "name": "Full name",
+      "phone": "Phone",
+      "message": "Message",
+      "submit": "Send by WhatsApp",
+      "placeholderMessage": "I would like to book an appointment for an assessment or for teeth whitening."
+    },
+    "info": {
+      "title": "Contact details",
+      "address": "Address",
+      "phone": "Phone",
+      "instagram": "Instagram",
+      "hours": "Appointments"
+    }
+  },
+  "aboutPage": {
+    "title": "Dr Chiche's clinic, in Jerusalem",
+    "who": {
+      "title": "The clinic",
+      "lead": "In the German Colony, in Jerusalem, Dr Chiche and his dental assistant see patients for attentive care.",
+      "rest": "The clinic specializes in dental implants, and also provides teeth whitening, dental cleaning, and cosmetic dentistry."
+    },
+    "where": {
+      "title": "The address",
+      "text": "The clinic is in Jerusalem, in the German Colony (Mochava Guermanit), at 11 Wyndham Deedes St. Access is straightforward."
+    },
+    "what": {
+      "title": "Care offered",
+      "text": "Dental implants, teeth whitening, dental cleaning, and cosmetic dentistry. Some of the results are published on Instagram, @_white___smile_."
+    },
+    "why": {
+      "title": "Why book an appointment here",
+      "text": "A neighborhood clinic, a practitioner who follows his own patients, and a specialization in dental implants. Teeth whitening and cosmetic care complete this practice."
+    },
+    "authority": {
+      "title": "Who the clinic is for",
+      "lead": "We welcome Jerusalem residents, visitors, and English-speaking patients.",
+      "rest": "For an appointment: 054-2064625. Instagram: @_white___smile_."
+    }
+  },
+  "footer": {
+    "tagline": "Dental implants, teeth whitening, and dental care — German Colony, Jerusalem",
+    "rights": "All rights reserved.",
+    "nav": "Navigation",
+    "nap": "White Smile Dental Clinic — 11 Wyndham Deedes St, Jerusalem — 054-2064625"
+  },
+  "whatsapp": {
+    "defaultMessage": "Hello, I would like to book an appointment at the clinic, in Jerusalem. Thank you.",
+    "stickyLabel": "WhatsApp"
+  },
+  "visual": {
+    "eyebrow": "German Colony, Jerusalem",
+    "heroTitle": "Dental implants and teeth whitening",
+    "heroSentence": "Dr Chiche sees you in the German Colony. The clinic specializes in dental implants, and also offers teeth whitening and cosmetic care.",
+    "ctaWhatsapp": "Book an appointment",
+    "ctaAbout": "The clinic",
+    "illustration": "Illustration photograph",
+    "servicesTitle": "Treatments",
+    "servicesLead": "Dental implants, teeth whitening, dental cleaning, and cosmetic dentistry, at the clinic.",
+    "benefitsTitle": "Why this clinic",
+    "practitionerName": "Dr Chiche",
+    "reviewsTitle": "Patient reviews",
+    "instagramTitle": "The clinic's work",
+    "instagramLead": "Other cases are published on Instagram.",
+    "instagramCta": "View the Instagram account",
+    "alt": {
+      "hero": "Portrait of a smile, soft light, pale background",
+      "clinic": "Bright treatment room at the clinic",
+      "whitening": "Close-up of a smile with light teeth",
+      "cleaning": "A smile in the chair of a bright clinic",
+      "aesthetic": "Front view of a smile, light clothing",
+      "implant": "Treatment room at the clinic"
+    },
+    "care": {
+      "implant": "Dental implants",
+      "whitening": "Teeth whitening",
+      "cleaning": "Dental cleaning",
+      "aesthetic": "Cosmetic dentistry"
+    },
+    "pages": {
+      "services": "Dental care in Jerusalem",
+      "pricing": "Prices",
+      "about": "The clinic",
+      "contact": "Contact"
+    }
+  }
+}

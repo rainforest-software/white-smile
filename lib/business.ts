@@ -1,6 +1,7 @@
 export const BUSINESS = {
   name: "White Smile Dental Clinic",
   nameFr: "Cabinet dentaire à Jérusalem",
+  nameEn: "Dental clinic in Jerusalem",
   nameHe: "מרפאת שיניים בירושלים",
   nameBrand: "White Smile",
   instagramHandle: "_white___smile_",
@@ -8,6 +9,8 @@ export const BUSINESS = {
   practitionerHe: "ד\"ר Chiche",
   description:
     "Cabinet dentaire à la colonie allemande, Jérusalem. Le Dr Chiche et son assistante dentaire. Spécialisé en implantologie, blanchiment, nettoyage et esthétique dentaire. Rendez-vous : 054-2064625.",
+  descriptionEn:
+    "Dr Chiche's clinic in the German Colony, Jerusalem. The clinic specializes in dental implants, teeth whitening, dental cleaning, and cosmetic dentistry. Appointments: 054-2064625.",
   descriptionHe:
     "מרפאת שיניים במושבה הגרמנית, ירושלים. ד\"ר Chiche והסייעת. התמחות בהשתלות שיניים, הלבנה, ניקוי ואסתטיקה דנטלית. לתור: 054-2064625.",
   url: "https://white-smile-tau.vercel.app",
@@ -31,6 +34,7 @@ export const BUSINESS = {
   },
   appointmentNote: {
     fr: "Sur rendez-vous — 054-2064625",
+    en: "By appointment — 054-2064625",
     he: "בתיאום מראש — 054-2064625",
   },
   priceRange: "₪₪",
@@ -38,33 +42,44 @@ export const BUSINESS = {
     {
       id: "implant",
       nameFr: "Implantologie",
+      nameEn: "Dental implants",
       nameHe: "השתלות שיניים",
       descriptionFr:
         "Le cabinet est spécialisé en implantologie. Le Dr Chiche vous reçoit pour le bilan, la pose des implants et le suivi, dans un cadre prévu pour ce soin.",
+      descriptionEn:
+        "The clinic specializes in dental implants. Dr Chiche sees you for the assessment, implant placement, and follow-up, in a setting designed for this care.",
       descriptionHe:
         "המרפאה מתמחה בהשתלות שיניים. ד\"ר Chiche מקבל לייעוץ, להתקנת שתלים ולמעקב, במסגרת המתאימה לטיפול הזה.",
     },
     {
       id: "whitening",
       nameFr: "Blanchiment dentaire",
+      nameEn: "Teeth whitening",
       nameHe: "הלבנת שיניים",
       descriptionFr:
         "Le blanchiment laser professionnel se déroule en deux séances, avec un gel à usage professionnel.",
+      descriptionEn:
+        "Professional laser teeth whitening takes place in two sessions, with a gel for professional use.",
       descriptionHe:
         "הלבנת הלייזר המקצועית נערכת בשתי פגישות, עם ג'ל לשימוש מקצועי.",
     },
     {
       id: "cleaning",
       nameFr: "Nettoyage dentaire",
+      nameEn: "Dental cleaning",
       nameHe: "ניקוי שיניים",
       descriptionFr: "Nettoyage dentaire, au cabinet.",
+      descriptionEn: "The clinic also provides dental cleaning, in the German Colony, in Jerusalem.",
       descriptionHe: "ניקוי שיניים, במרפאה.",
     },
     {
       id: "aesthetic",
       nameFr: "Esthétique dentaire",
+      nameEn: "Cosmetic dentistry",
       nameHe: "אסתטיקה דנטלית",
       descriptionFr: "Esthétique dentaire, au cabinet.",
+      descriptionEn:
+        "Cosmetic dentistry is part of the clinic's care, along with dental implants and teeth whitening.",
       descriptionHe: "אסתטיקה דנטלית, במרפאה.",
     },
   ],
@@ -82,7 +97,7 @@ export const BUSINESS = {
   },
 } as const;
 
-export const LOCALES = ["fr", "he"] as const;
+export const LOCALES = ["fr", "en", "he"] as const;
 export type Locale = (typeof LOCALES)[number];
 
 export const DEFAULT_LOCALE: Locale = "fr";
@@ -98,6 +113,7 @@ export function getTelUrl(): string {
 export function getBusinessName(locale: Locale): string {
   const names: Record<Locale, string> = {
     fr: BUSINESS.gbpName,
+    en: BUSINESS.gbpName,
     he: BUSINESS.gbpName,
   };
   return names[locale];
@@ -107,12 +123,18 @@ export function getFullAddress(locale: Locale): string {
   if (locale === "he") {
     return `${BUSINESS.address.streetHe}, ירושלים, ישראל`;
   }
+  if (locale === "en") {
+    return `${BUSINESS.address.street}, Jerusalem, Israel`;
+  }
   return `${BUSINESS.address.street}, Jérusalem, Israël`;
 }
 
 export function getFullAddressWithNeighborhood(locale: Locale): string {
   if (locale === "he") {
     return `${BUSINESS.address.streetHe}, ${BUSINESS.address.neighborhoodHe}, ירושלים`;
+  }
+  if (locale === "en") {
+    return `${BUSINESS.address.street}, ${BUSINESS.address.area}, Jerusalem`;
   }
   return `${BUSINESS.address.street}, ${BUSINESS.address.neighborhood}, Jérusalem`;
 }

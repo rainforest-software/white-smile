@@ -22,14 +22,16 @@ export function GET() {
     },
     services: BUSINESS.services.map((service) => ({
       name: service.nameFr,
+      nameEn: service.nameEn,
       nameHe: service.nameHe,
       description: service.descriptionFr,
+      descriptionEn: service.descriptionEn,
       descriptionHe: service.descriptionHe,
     })),
     contactPoint: {
       "@type": "ContactPoint",
       telephone: BUSINESS.phone,
-      availableLanguage: ["French", "Hebrew"],
+      availableLanguage: ["French", "Hebrew", "English"],
     },
   };
 

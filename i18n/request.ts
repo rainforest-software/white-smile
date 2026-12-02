@@ -4,7 +4,8 @@ import { routing } from "./routing";
 export default getRequestConfig(async ({ requestLocale }) => {
   let locale = await requestLocale;
 
-  if (!locale || !routing.locales.includes(locale as "fr" | "he")) {
+  const supported = routing.locales as readonly string[];
+  if (!locale || !supported.includes(locale)) {
     locale = routing.defaultLocale;
   }
 
